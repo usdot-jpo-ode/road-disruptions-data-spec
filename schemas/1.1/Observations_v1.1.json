@@ -1,0 +1,496 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Transportation ITS Observations GeoJSON Feed (draft-07)",
+  "description": "GeoJSON FeatureCollection for Road Weather, Automatic Vehicle Location (AVL), and Vehicle Canbus observations with feed metadata and authoritative data sources.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "type",
+    "features",
+    "feedInfo"
+  ],
+  "properties": {
+    "type": {
+      "const": "FeatureCollection"
+    },
+    "features": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/ObservationFeature"
+      }
+    },
+    "feedInfo": {
+      "$ref": "FeedInfo.json#/definitions/FeedInfo"
+    }
+  },
+  "definitions": {
+    "ObservationFeature": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "properties",
+        "geometry"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "RFC4122 UUID"
+        },
+        "type": {
+          "const": "Feature",
+          "description": "The GeoJSON object type; must be 'Feature'."
+        },
+        "geometry": {
+          "$ref": "LocationsSchema.json#/definitions/PointGeometry"
+        },
+        "properties": {
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/definitions/ObservationSourceBase"
+            }
+          ],
+          "oneOf": [
+            {
+              "$ref": "#/definitions/RoadWeatherStation"
+            },
+            {
+              "$ref": "#/definitions/AVLVehicle"
+            },
+            {
+              "$ref": "#/definitions/CANbusVehicle"
+            }
+          ]
+        }
+      },
+      "description": "The container object for a specific RoadWeather, AVL, or VehicleCANbus Feature; an instance of a GeoJSON Feature."
+    },
+    "ObservationSourceBase": {
+      "type": "object",
+      "required": [
+        "timestamp",
+        "observationSource",
+        "data_source_id"
+      ],
+      "properties": {
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The UTC date and time (formatted according to RFC 3339, Section 5.6) when the observation was observed (e.g., 2020-11-03T19:37:00Z)."
+        },
+        "observationSource": {
+          "type": "string",
+          "enum": ["Road Weather", "AVL", "Vehicle CAN bus"]
+        },
+        "data_source_id" : {
+          "type": "string",
+          "format": "uuid"
+        }
+      },
+      "description": "Shared properties of all observation sources",
+      "additionalProperties": true
+    },
+    "RoadWeatherStation": {
+      "type": "object",
+      "required": [
+        "stationId",
+        "stationType",
+        "observations",
+        "observationSource"
+      ],
+      "properties": {
+        "observationSource": {
+              "const": "Road Weather"
+        },
+        "stationId": {
+          "type": "string",
+          "description": "Name or id of the station"
+        },
+        "stationType": {
+          "type": "string",
+          "$ref": "EnumerationsSchema.json#/definitions/RoadWeatherStationTypeEnum"
+        },
+        "observations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/RoadWeatherObservation",
+            "description": "List of observations for the station"
+          }
+        }
+      },
+      "description": "Road Weather station"
+    },
+    "RoadWeatherObservationBase": {
+      "type": "object",
+      "required": [
+        "timestamp",
+        "observationType",
+        "observationValue",
+        "observationUnit",
+        "observationIndex"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "observationType": {
+          "type": "string",
+          "$ref": "EnumerationsSchema.json#/definitions/RoadWeatherObservationTypeEnum",
+          "description": "Type of observation selected from list"
+        },
+        "observationValue": {
+          "type": "string",
+          "description": "Value recorded for the selected observation"
+        },
+        "observationUnit": {
+          "type": "string",
+          "description": "Units for the selected observation"
+        },
+        "observationIndex": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Index for the selected observation. Zero-based sequence number used to distinguish multiple observations of the same observationType within an observation set. A value of 0 indicates the primary or only observation. Additional observations of the same observationType shall be numbered consecutively starting at 1."
+        },
+        "sensorType": {
+          "type": "string",
+          "description": "Type of sensor used for the observation"
+        }
+      },
+      "description": "Road Weather data"
+    },
+    "RoadWeatherObservation": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/RoadWeatherObservationBase"
+        }
+      ],
+      "oneOf": [
+        {
+          "properties": {
+            "observationType": {
+              "const": "CloudSituation"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/CloudSituationEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "const": "MobileObservationGroundStateV4"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/MobileObservationGroundStateEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "const": "MobileObservationPavementV4"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/MobileObservationPavementEnum"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "enum": [
+                "PrecipSituation",
+                "precipitationSensorPrecipSituation"
+              ]
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/PrecipSituationEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "enum": [
+                "PrecipYesNo",
+                "precipitationSensorPrecipYesNo"
+              ]
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/PrecipYesNoEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "const": "SurfaceBlackIceSignal"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/SurfaceBlackIceSignalEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "const": "SurfaceStatus"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/SurfaceStatusEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "const": "VisibilitySituation"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/VisibilitySituationEnum"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "const": "pavementSensorForecastCondition"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/PavementSensorForecastConditionEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "const": "pavementSensorSurfaceCondition"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/PavementSensorSurfaceConditionEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        },
+        {
+          "properties": {
+            "observationType": {
+              "const": "windSensorSituation"
+            },
+            "observationValue": {
+              "$ref": "EnumerationsSchema.json#/definitions/WindSensorSituationEnum",
+              "description": "Value recorded for the selected observation"
+            }
+          }
+        }
+      ],
+      "description": "Road Weather observation"
+    },
+    "AVLVehicle": {
+      "type": "object",
+      "required": [
+        "vehicleId",
+        "vehicleDirection",
+        "observations",
+        "observationSource"
+      ],
+      "properties": {
+        "observationSource": {
+              "const": "AVL"
+        },
+        "vehicleId": {
+          "type": "string",
+          "description": "ID of the vehicle"
+        },
+        "vehicleType": {
+          "type": "string",
+          "$ref": "EnumerationsSchema.json#/definitions/VehicleTypeEnum",
+          "description": "Type of vehicle as defined in the VehicleType enumeration"
+        },
+        "vehicleDirection": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 360,
+          "description": "Vehicle heading measured clockwise from true north in degrees"
+        },
+        "vehicleSpeed": {
+          "type": "number",
+          "description": "Vehicle speed in mph"
+        },
+        "laneOfTravel": {
+          "type": "string",
+          "description": "Lane in which the vehicle is traveling"
+        },
+        "cameraLinks": {
+          "type": "array",
+          "items": {
+            "$ref": "CameraSchema.json#/definitions/Camera"
+          },
+          "description": "One or more image/video URIs."
+        },
+        "observations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/AVLObservation"
+          },
+          "description": "One or more observations."
+        }
+      },
+      "description": "Automatic Vehicle Location (AVL) data"
+    },
+    "AVLObservation": {
+      "type": "object",
+      "required": [
+        "timestamp",
+        "observationType",
+        "observationValue",
+        "observationUnit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "observationType": {
+          "type": "string",
+          "$ref": "EnumerationsSchema.json#/definitions/AVLObservationTypeEnum",
+          "description": "Type of observation selected from list"
+        },
+        "observationValue": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string",
+              "$ref": "EnumerationsSchema.json#/definitions/AVLObservationValueEnum"
+            },
+            {
+              "type": "string",
+              "description": "Value recorded for the selected observation"
+            }
+          ],
+          "description": "Numeric or enumerated/string value depending on observation type."
+        },
+        "observationValueManual": {
+          "type": "string"
+        },
+        "observationUnit": {
+          "type": "string",
+          "description": "Units for the selected observation"
+        },
+        "sensorType": {
+          "type": "string",
+          "description": "Type of sensor used for the observation"
+        }
+      },
+      "description": "Automatic Vehicle Location (AVL) observation"
+    },
+    "CANbusVehicle": {
+      "type": "object",
+      "required": [
+        "vehicleId",
+        "vehicleDirection",
+        "observations",
+        "observationSource"
+      ],
+      "properties": {
+        "observationSource": {
+              "const": "Vehicle CAN bus"
+        },
+        "vehicleId": {
+          "type": "string"
+        },
+        "vehicleType": {
+          "type": "string",
+          "$ref": "EnumerationsSchema.json#/definitions/VehicleTypeEnum"
+        },
+        "vehicleDirection": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 360
+        },
+        "vehicleSpeed": {
+          "type": "number",
+          "description": "mph"
+        },
+        "laneOfTravel": {
+          "type": "string"
+        },
+        "observations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/CANbusObservation"
+          }
+        }
+      },
+      "description": "Vehicle CANbus data"
+    },
+    "CANbusObservation": {
+      "type": "object",
+      "required": [
+        "timestamp",
+        "observationType",
+        "observationValue",
+        "observationUnit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Time observation was captured."
+        },
+        "observationType": {
+          "type": "string",
+          "$ref": "EnumerationsSchema.json#/definitions/CANbusObservationTypeEnum",
+          "description": "Type of observation selected from list"
+        },
+        "observationValue": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string",
+              "enum": [
+                "on",
+                "off"
+              ]
+            },
+            {
+              "type": "string",
+              "description": "Value recorded for the selected observation"
+            }
+          ],
+          "description": "Numeric or on/off/string depending on observation type."
+        },
+        "observationUnit": {
+          "type": "string",
+          "description": "Units for the selected observation"
+        },
+        "sensorType": {
+          "type": "string",
+          "description": "Type of sensor used for the observation"
+        }
+      },
+      "description": "Vehicle CANbus observation"
+    }
+  }
+}

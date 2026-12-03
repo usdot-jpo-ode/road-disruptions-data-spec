@@ -1,0 +1,106 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Event Feed Information",
+  "definitions": {
+    "FeedInfo": {
+      "type": "object",
+      "required": [
+        "id",
+        "publisher",
+        "published_frequency",
+        "published_date_time",
+        "version",
+        "license",
+        "data_sources"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "RFC4122 UUID"
+        },
+        "publisher": {
+          "type": "string",
+          "description": "The organization responsible for publishing the feed. Examples: Virginia Department of Transportation, Kentucky Transportation Cabinet, Consultant ABC, Vendor XYZ. Do not abbreviate or use acronyms."
+        },
+        "contact_name": {
+          "type": "string",
+          "description": "The name of the individual or group responsible for publishing the data feed."
+        },
+        "contact_email": {
+          "type": "string",
+          "format": "email",
+          "description": "The email address of the individual or group responsible for publishing the data feed."
+        },
+        "published_frequency": {
+          "type": "integer",
+          "minimum": -1,
+          "description": "The frequency in seconds at which the data feed is published."
+        },
+        "published_date_time": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The UTC (Coordinated Universal Time) date and time when the GeoJSON file (representing the instance of the feed) was generated. Example: '2016-11-03T19:37:00Z'."
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$",
+          "description": "The Event specification version used to create the data feed, in 'major.minor' format. Example: version 1.6 or version 2.0"
+        },
+        "license": {
+          "const": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "description": "The URL of the license that applies to the data in the Event feed. This *must* be the string \"https://creativecommons.org/publicdomain/zero/1.0/\"."
+        },
+        "data_sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/FeedDataSource"
+          },
+          "description": "A list of specific data sources for the Event data in the feed."
+        }
+      }
+    },
+    "FeedDataSource": {
+      "title": "Event Feed Data Source",
+      "type": "object",
+      "required": [
+        "data_source_id",
+        "organization_name",
+        "collection_frequency",
+        "collection_date_time"
+      ],
+      "properties": {
+        "data_source_id": {
+          "type": "string",
+          "description": "Unique identifier for the organization providing Event data. This identifier is a Universally Unique Identifier (UUID) as defined in [RFC 4122] (https://datatracker.ietf.org/doc/html/rfc4122). The UUID will remain constant (will not change over time) representing the owner of the data."
+        },
+        "organization_name": {
+          "type": "string",
+          "description": "The name of the organization for the authoritative source of the work zone data. Examples: Virginia Department of Transportation, Kentucky Transportation Cabinet, Consultant ABC, Vendor XYZ. Do not abbreviate the organization's name or use acronyms."
+        },
+        "contact_name": {
+          "type": "string",
+          "description": "The name of the individual or group responsible for the data source."
+        },
+        "contact_email": {
+          "type": "string",
+          "format": "email",
+          "description": "The email address of the individual or group responsible for the data source."
+        },
+        "collection_frequency": {
+          "type": "integer",
+          "minimum": -1,
+          "description": "The frequency in seconds at which the data is collected. Example: ('60' = 1 minute); ('-1' = not being updated); ('0' - update on change)"
+        },
+        "collection_date_time": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The UTC date and time when the data was last collected. Example: '2016-11-03T19:37:00Z'."
+        }
+      },
+      "description": "Describes information about specific data source(s) used to build the Event or the Observation data feed. Examples: Virginia Department of Transportation, Kentucky Transportation Cabinet, Consultant ABC, Vendor XYZ"
+    }
+  },
+  "description": "Describes Event feed header information such as metadata, contact information, and data sources."
+}

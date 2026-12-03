@@ -1,0 +1,162 @@
+{
+  "type": "FeatureCollection",
+  "feedInfo": {
+    "id": "f47ac10b-58cc-4372-a567-0e02b2c3d480",
+    "published_frequency": 120,
+    "published_date_time": "2026-12-01T17:08:00Z",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "publisher": "State Department of Transportation",
+    "contactName": "ITS Operations Center",
+    "contactEmail": "its-ops@dot.example.gov",
+    "updateFrequency": 60,
+    "version": "1.0",
+    "data_sources": [ 
+      {
+        "data_source_id": "f47ac10b-58cc-4372-a567-0e02b2c3d481",
+        "organization_name": "State DOT",
+        "collection_frequency": 120,
+        "collection_date_time": "2026-12-01T17:07:00Z"
+      }
+    ]
+  },
+  "features": [
+    {
+      "id": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.9857, 40.7484]
+      },
+      "properties": {
+        "timestamp": "2026-12-01T21:30:00Z",
+        "observationSource": "Road Weather",
+        "data_source_id": "f47ac10b-58cc-4372-a567-0e02b2c3d481",
+        "stationId": "RWIS-I87-MM042",
+        "stationType": "permanent",
+        "observations": [
+          {
+            "timestamp": "2026-12-01T21:29:45Z",
+            "observationType": "SurfaceStatus",
+            "observationValue": "chemicallyWet",
+            "observationUnit": "enum",
+            "observationIndex": 0,
+            "sensorType": "Non-Invasive Pavement Sensor"
+          },
+          {
+            "timestamp": "2026-12-01T21:29:45Z",
+            "observationType": "SurfaceBlackIceSignal",
+            "observationValue": "noIce",
+            "observationUnit": "enum",
+            "observationIndex": 0,
+            "sensorType": "Non-Invasive Pavement Sensor"
+          },
+          {
+            "timestamp": "2026-12-01T21:29:50Z",
+            "observationType": "PrecipSituation",
+            "observationValue": "snowModerate",
+            "observationUnit": "enum",
+            "observationIndex": 0,
+            "sensorType": "Optical Present Weather Sensor"
+          },
+          {
+            "timestamp": "2026-12-01T21:29:50Z",
+            "observationType": "pavementSensorForecastCondition",
+            "observationValue": "iceAdvisory",
+            "observationUnit": "enum",
+            "observationIndex": 0,
+            "sensorType": "RWIS Forecast Engine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.9680, 40.7851]
+      },
+      "properties": {
+        "timestamp": "2026-12-01T21:30:10Z",
+        "observationSource": "AVL",
+        "data_source_id": "f47ac10b-58cc-4372-a567-0e02b2c3d481",
+        "vehicleId": "PLOW-402",
+        "vehicleType": "Heavy Duty",
+        "vehicleDirection": 185.5,
+        "vehicleSpeed": 32.0,
+        "laneOfTravel": "right",
+        "cameraLinks": [
+          {
+            "url": "https://cameras.dot.example.gov/fleet/plow-402/front.jpg",
+            "description": "Forward-facing dash camera"
+          }
+        ],
+        "observations": [
+          {
+            "timestamp": "2026-12-01T21:30:08Z",
+            "observationType": "Plow Status",
+            "observationValue": "down",
+            "observationUnit": "position",
+            "sensorType": "Hydraulic Position Switch"
+          },
+          {
+            "timestamp": "2026-12-01T21:30:08Z",
+            "observationType": "Spreader Status",
+            "observationValue": "on",
+            "observationUnit": "state",
+            "sensorType": "Spreader Controller"
+          },
+          {
+            "timestamp": "2026-12-01T21:30:08Z",
+            "observationType": "Driver observation",
+            "observationValue": "Heavy slush accumulation in right lane near exit 14",
+            "observationValueManual": "Heavy slush accumulation in right lane near exit 14",
+            "observationUnit": "text",
+            "sensorType": "In-Cab MDT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.9442, 40.6782]
+      },
+      "properties": {
+        "timestamp": "2026-12-01T21:30:15Z",
+        "observationSource": "Vehicle CAN bus",
+        "data_source_id": "f47ac10b-58cc-4372-a567-0e02b2c3d481",
+        "vehicleId": "FLEET-8819",
+        "vehicleType": "Light Duty",
+        "vehicleDirection": 90.0,
+        "vehicleSpeed": 48.2,
+        "laneOfTravel": "center",
+        "observations": [
+          {
+            "timestamp": "2026-12-01T21:30:14Z",
+            "observationType": "Traction Control Status",
+            "observationValue": "on",
+            "observationUnit": "state",
+            "sensorType": "J1939 Chassis Controller"
+          },
+          {
+            "timestamp": "2026-12-01T21:30:14Z",
+            "observationType": "Antilock Braking System (ABS) Status",
+            "observationValue": "off",
+            "observationUnit": "state",
+            "sensorType": "J1939 Brake Controller"
+          },
+          {
+            "timestamp": "2026-12-01T21:30:14Z",
+            "observationType": "Accelerometers",
+            "observationValue": -0.32,
+            "observationUnit": "g",
+            "sensorType": "Inertial Measurement Unit"
+          }
+        ]
+      }
+    }
+  ]
+}

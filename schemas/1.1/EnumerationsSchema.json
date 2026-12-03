@@ -1,0 +1,363 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Event Location Schemas",
+  "definitions": {
+    "CloudSituationEnum": {
+      "type": "string",
+      "enum": [
+        "overcast",
+        "cloudy",
+        "partlyCloudy",
+        "mostlyClear",
+        "clear"
+      ]
+    },
+    "MobileObservationGroundStateEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "dry",
+        "moist",
+        "wet",
+        "flooded",
+        "frozen",
+        "glaze",
+        "dustySandy",
+        "veryDry",
+        "icy",
+        "patchyWetSnow",
+        "moderateWetSnowCover",
+        "fullWetSnowCover",
+        "patchyDrySnow",
+        "moderateDrySnowCover",
+        "fullDrySnowCover",
+        "driftingSnow",
+        "unknown",
+        "puddles",
+        "standingWater",
+        "flowingWater",
+        "freshSnow",
+        "plowedSnow",
+        "slush"
+      ]
+    },
+    "MobileObservationPavementEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "dry",
+        "wet",
+        "puddles",
+        "shallowStandingWater",
+        "shallowFlowingWater",
+        "deepStandingWater",
+        "deepFlowingWater",
+        "dustingFreshSnow",
+        "moderateFreshSnow",
+        "deepFreshSnow",
+        "plowedSnow",
+        "slush",
+        "packedSnowPatches",
+        "packedSnow",
+        "lightSnowDrifts",
+        "moderateSnowDrifts",
+        "heavySnowDrifts",
+        "frost",
+        "icePatches",
+        "moderatelyIcy",
+        "heavyIcing",
+        "blackIce",
+        "sheetIce",
+        "frozenSlush",
+        "absorption",
+        "absorptionAtDewpoint",
+        "bareAndDry",
+        "bareAndWet",
+        "blowingsnow",
+        "chemicallyWet",
+        "dew",
+        "damp",
+        "wetSlush"
+      ]
+    },
+    "PrecipSituationEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "unknown",
+        "noPrecipitation",
+        "unidentifiedSlight",
+        "unidentifiedModerate",
+        "unidentifiedHeavy",
+        "snowSlight",
+        "snowModerate",
+        "snowHeavy",
+        "rainSlight",
+        "rainModerate",
+        "rainHeavy",
+        "frozenPrecipitationSlight",
+        "frozenPrecipitationModerate",
+        "frozenPrecipitationHeavy"
+      ]
+    },
+    "PrecipYesNoEnum": {
+      "type": "string",
+      "enum": [
+        "precip",
+        "noPrecip",
+        "error"
+      ]
+    },
+    "SurfaceBlackIceSignalEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "noIce",
+        "blackIce",
+        "detectorError"
+      ]
+    },
+    "SurfaceStatusEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "error",
+        "dry",
+        "traceMoisture",
+        "wet",
+        "chemicallyWet",
+        "iceWarning",
+        "iceWatch",
+        "snowWarning",
+        "snowWatch",
+        "absorption",
+        "dew",
+        "frost",
+        "absorptionAtDewpoint"
+      ]
+    },
+    "VisibilitySituationEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "unknown",
+        "clear",
+        "fogNotPatchy",
+        "patchyFog",
+        "blowingSnow",
+        "smoke",
+        "seaSpray",
+        "vehicleSpray",
+        "blowingDustOrSand",
+        "sunGlare",
+        "swarmsOfInsects"
+      ]
+    },
+    "PavementSensorForecastConditionEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "error",
+        "noAdvisory",
+        "iceAdvisory",
+        "slushAdvisory",
+        "freezeAdvisory",
+        "freezeHazard",
+        "noReport"
+      ]
+    },
+    "PavementSensorSurfaceConditionEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "error",
+        "dry",
+        "moist",
+        "chemicallyMoist",
+        "wet",
+        "chemicallyWet",
+        "standingWater",
+        "frost",
+        "slush",
+        "snow",
+        "ice",
+        "noReport"
+      ]
+    },
+    "WindSensorSituationEnum": {
+      "type": "string",
+      "enum": [
+        "other",
+        "unknown",
+        "calm",
+        "lightBreeze",
+        "moderateBreeze",
+        "strongBreeze",
+        "gale",
+        "moderateGale",
+        "strongGale",
+        "stormWinds",
+        "hurricaneForceWinds",
+        "gustyWinds"
+      ]
+    },
+    "RoadWeatherStationTypeEnum": {
+      "type": "string",
+      "enum": [
+        "permanent",
+        "transportable",
+        "mobile",
+        "virtual nowcast",
+        "virtual forecast",
+        "avl",
+        "vehicle CAN bus"
+      ]
+    },
+    "RoadWeatherObservationTypeEnum": {
+      "enum": [
+        "CloudCoverSituationV4",
+        "AdjacentSnowDepth",
+        "AirTemperature",
+        "CO",
+        "CO2V4",
+        "DewpointTemp",
+        "IceThickness",
+        "InstantaneousSolarRadiationV4",
+        "InstantaneousTerrestrialRadiationV4",
+        "MaxTemp",
+        "MinTemp",
+        "NO2",
+        "NOV4",
+        "O3V4",
+        "PavementElevation",
+        "PavementExposure",
+        "PavementTemperature",
+        "PM10",
+        "PM25",
+        "Precipitation24Hours",
+        "PrecipitationEndTime",
+        "PrecipitationOneHour",
+        "PrecipitationSixHours",
+        "PrecipitationStartTime",
+        "PrecipitationThreeHours",
+        "PrecipitationTwelveHours",
+        "PrecipRate",
+        "RelativeHumidity",
+        "RoadwaySnowDepth",
+        "RoadwaySnowPackDepth",
+        "SnowfallAccumRate",
+        "SO2",
+        "SolarRadiation",
+        "SubSurfaceMoisture",
+        "SubSurfaceSensorDepth",
+        "SubSurfaceTemperature",
+        "SurfaceConductivityV2",
+        "SurfaceFreezePoint",
+        "SurfaceIceOrWaterDepth",
+        "SurfaceSalinity",
+        "SurfaceTemperature",
+        "TotalRadiation",
+        "TotalRadiationPeriod",
+        "TotalRadiationV4",
+        "TotalSun",
+        "TotalSunV4",
+        "Visibility",
+        "WaterDepth",
+        "WetbulbTemp",
+        "humiditySensorDewpointTemp",
+        "humiditySensorRelativeHumidity",
+        "humiditySensorTemperatureInformation",
+        "humiditySensorWetbulbTemp",
+        "numEssPavementSensors",
+        "numEssSubSurfaceSensors",
+        "pavementIcePercentage",
+        "pavementSensorFrictionCoefficient",
+        "pavementSensorTemperatureDepth",
+        "precipitationSensorAdjacentSnowDepth",
+        "precipitationSensorIceThickness",
+        "precipitationSensorPeriod",
+        "precipitationSensorPrecipitation24Hours",
+        "precipitationSensorPrecipitationEndTime",
+        "precipitationSensorPrecipitationOneHour",
+        "precipitationSensorPrecipitationSixHours",
+        "precipitationSensorPrecipitationStartTime",
+        "precipitationSensorPrecipitationThreeHours",
+        "precipitationSensorPrecipitationTwelveHours",
+        "precipitationSensorPrecipitationUserDefined",
+        "precipitationSensorPrecipRate",
+        "precipitationSensorRoadwaySnowDepth",
+        "precipitationSensorRoadwaySnowPackDepth",
+        "precipitationSensorSnowfallAccumRate",
+        "waterLevelSensorReading",
+        "waterLevelSensorReferencePoint",
+        "waterLevelSensorWarningLevel",
+        "windSensorAvgDirection",
+        "windSensorAvgSpeed",
+        "windSensorGustDirection",
+        "windSensorGustSpeed",
+        "windSensorSpotDirection",
+        "windSensorSpotSpeed",
+        "CloudSituation",
+        "MobileObservationGroundStateV4",
+        "MobileObservationPavementV4",
+        "PrecipSituation",
+        "precipitationSensorPrecipSituation",
+        "PrecipYesNo",
+        "precipitationSensorPrecipYesNo",
+        "SurfaceBlackIceSignal",
+        "SurfaceStatus",
+        "VisibilitySituation",
+        "pavementSensorForecastCondition",
+        "pavementSensorSurfaceCondition",
+        "windSensorSituation"
+      ]
+    },
+    "CANbusObservationTypeEnum": {
+      "type": "string",
+      "enum": [
+        "Traction Control Status",
+        "Stability Control Status",
+        "Automatic Light Sensor",
+        "Antilock Braking System (ABS) Status",
+        "Accelerometers",
+        "Lane Keep Assist Status",
+        "Lidar",
+        "Radar"
+      ]
+    },
+    "AVLObservationTypeEnum": {
+      "type": "string",
+      "enum": [
+        "Spreader Status",
+        "Plowing Status",
+        "Snow Blowing Status",
+        "Plow Status",
+        "Strobe Lights Status",
+        "Windshield Wiper Status",
+        "Windshield Wiper Intensity",
+        "Solar Sensor Status",
+        "Driver observation"
+      ]
+    },
+    "VehicleTypeEnum": {
+      "type": "string",
+      "enum": [
+        "Heavy Duty",
+        "Medium Duty",
+        "Light Duty"
+      ]
+    },
+    "AVLObservationValueEnum": {
+      "type": "string",
+      "enum": [
+        "on",
+        "off",
+        "yes",
+        "no",
+        "up",
+        "down"
+      ]
+    }
+  },
+  "description": "Reusable Enumeration definitions."
+}

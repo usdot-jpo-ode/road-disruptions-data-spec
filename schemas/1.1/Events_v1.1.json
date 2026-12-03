@@ -1,0 +1,759 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Events v1.1 Event Feed",
+  "type": "object",
+  "required": [
+    "feedInfo",
+    "type",
+    "features"
+  ],
+  "properties": {
+    "feedInfo": {
+      "$ref": "FeedInfo.json#/definitions/FeedInfo"
+    },
+    "type": {
+      "const": "FeatureCollection",
+      "description": "The GeoJSON type."
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/EventFeature"
+      },
+      "description": "An array of GeoJSON Feature objects which represent events."
+    },
+    "bbox": {
+      "$ref": "LocationsSchema.json#/definitions/BoundingBox"
+    }
+  },
+  "description": "The GeoJSON output of an Event Feed v1.0 for Incidents, Planned Special Events, Road Weather, and Detours.",
+  "definitions": {
+    "EventFeature": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "properties",
+        "geometry"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "RFC4122 UUID",
+          "format": "uuid"
+        },
+        "type": {
+          "const": "Feature",
+          "description": "The GeoJSON object type; must be 'Feature'."
+        },
+        "properties": {
+          "type": "object",
+          "oneOf": [
+            {
+              "$ref": "#/definitions/IncidentEvent"
+            },
+            {
+              "$ref": "#/definitions/PlannedSpecialEvent"
+            },
+            {
+              "$ref": "#/definitions/RoadWeatherEvent"
+            },
+            {
+              "$ref": "#/definitions/DetourRoadEvent"
+            }
+          ]
+        },
+        "geometry": {
+          "oneOf": [
+            {
+              "$ref": "LocationsSchema.json#/definitions/Point"
+            },
+            {
+              "$ref": "LocationsSchema.json#/definitions/LineString"
+            },
+            {
+              "$ref": "LocationsSchema.json#/definitions/Polygon"
+            },
+            {
+              "$ref": "LocationsSchema.json#/definitions/MultiLineString"
+            }
+          ]
+        },
+        "bbox": {
+          "$ref": "LocationsSchema.json#/definitions/BoundingBox"
+        }
+      },
+      "description": "The container object for a specific Incident, Planned Special Event, Road Weather or Detour event; an instance of a GeoJSON Feature."
+    },
+    "EventDetails": {
+      "type": "object",
+      "required": [
+        "core_details",
+        "reference_post_unit"
+      ],
+      "properties": {
+        "core_details": {
+          "$ref": "#/definitions/EventCoreDetails"
+        },
+        "beginning_cross_street": {
+          "type": "string",
+          "description": "Name or number of the nearest cross street along the roadway where the event begins."
+        },
+        "ending_cross_street": {
+          "type": "string",
+          "description": "Name or number of the nearest cross street along the roadway where the event ends."
+        },
+        "beginning_reference_post": {
+          "type": "number",
+          "minimum": 0,
+          "description": "The linear distance measured against a reference post marker along a roadway where the event begins."
+        },
+        "ending_reference_post": {
+          "type": "number",
+          "minimum": 0,
+          "description": "The linear distance measured against a reference post marker along a roadway where the event ends."
+        },
+        "reference_post_unit": {
+          "$ref": "#/definitions/UnitOfMeasurement",
+          "description": "The unit used for reference post."
+        },
+        "is_start_position_verified": {
+          "type": "boolean",
+          "description": "Indicates if the start position (first geometric coordinate pair) is based on actual reported data from a GPS-equipped device that measured the location of the start of the work zone."
+        },
+        "is_end_position_verified": {
+          "type": "boolean",
+          "description": "Indicates if the end position (last geometric coordinate pair) is based on actual reported data from a GPS-equipped device that measured the location of the end of the work zone."
+        },
+        "start_date": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The UTC date and time when the road event began (e.g., 2020-11-03T19:37:00Z)."
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The UTC date and time (formatted according to RFC 3339, Section 5.6) when the road event ends (e.g., 2020-11-03T19:37:00Z)."
+        },
+        "is_start_date_verified": {
+          "type": "boolean",
+          "description": "Indicates if work has been confirmed to have started, such as from a person or field device."
+        },
+        "is_end_date_verified": {
+          "type": "boolean",
+          "description": "Indicates if work has been confirmed to have ended, such as from a person or field device."
+        },
+        "vehicle_lane_impact": {
+          "$ref": "#/definitions/VehicleLaneImpact"
+        },
+        "location_method": {
+          "$ref": "#/definitions/LocationMethod"
+        },
+        "restrictions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Restriction"
+          },
+          "description": "A list of zero or more restrictions applying to the road event."
+        },
+        "types_of_work": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/TypeOfWork"
+          },
+          "description": "A list of the types of work being done in a road event."
+        },
+        "lanes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Lane"
+          },
+          "description": "A list of individual lanes within a road event (roadway segment)."
+        },
+        "event_status": {
+          "type": "string",
+          "$ref": "#/definitions/IncidentEventStatus",
+          "description": "*An optional method to account for an event's status when using a timestamp is unavailable. See enumeration of Event Status below."
+        },
+        "cameraLinks": {
+          "type": "array",
+          "minimum": 0,
+          "items": {
+          "anyOf": [
+            {
+              "$ref": "CameraSchema.json#/definitions/Camera/Image"
+            },
+            {
+              "$ref": "CameraSchema.json#/definitions/Camera/Video"
+            }
+          ]
+          },
+          "description": "One or more image/video URIs."
+        }
+      }
+    },
+    "LocationMethod": {
+      "type": "string",
+      "enum": [
+        "Point",
+        "LineString",
+        "Polygon",
+        "MultiLineString"
+      ],
+      "description": "The typical method used to locate the beginning and end of an Event impact area."
+    },
+    "IncidentEvent": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/EventDetails"
+        },
+        {
+          "required": [
+            "is_start_position_verified",
+            "is_end_position_verified",
+            "start_date",
+            "end_date",
+            "location_method",
+            "incident_type"
+          ],
+          "properties": {
+            "core_details": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/EventCoreDetails"
+                },
+                {
+                  "properties": {
+                    "event_type": {
+                      "const": "Incident"
+                    }
+                  }
+                }
+              ]
+            },
+            "incident_type": {
+              "type": "string",
+              "description": "*Type of Incident (i.e., crash, HAZMAT spill, object(s) on roadway, disabled vehicle, wildfire, emergency response, road closure)"
+            },
+            "lanes_affected_amount": {
+              "type": "string",
+              "description": "*Number of lanes affected"
+            },
+            "lanes_affected_numbered": {
+              "type": "string",
+              "description": "*Specific lanes affected: The position of a lane in sequence on the roadway. This value is an index indicating the order of all the lanes for a road event, starting with 1 for the left-most lane."
+            },
+            "lanes_affected_text": {
+              "type": "string",
+              "description": "*A text description of the lanes affected or that will be affected."
+            },
+            "lanes_affected_status": {
+              "type": "string",
+              "description": "*Status of the lane for the traveling public. See enumeration of Lane Status below."
+            },
+            "lanes_affected_type": {
+              "type": "string",
+              "description": "*An indication of the type of lane or shoulder. See Enumeration of Lane Type below."
+            },
+            "emergency_response_on_scene": {
+              "type": "string",
+              "description": "*A designation of the presence of emergency responders at the scene. See enumeration of Emergency Response On-Scene below."
+            },
+            "detour_active": {
+              "type": "string",
+              "description": "*Yes/No designation."
+            },
+            "traveler_impact": {
+              "type": "string",
+              "description": "*A text description of the impacts to the traveling public (i.e., closure, slow moving traffic)."
+            },
+            "restrictions": {
+              "type": "string",
+              "description": "*A text description of restrictions applied to the traveling public (i.e., speed limit, detour)."
+            },
+            "traveler_advisory": {
+              "type": "string",
+              "description": "*A text description of best practices to safely navigate the incident (i.e., reroute or delay trip, avoid rubbernecking). "
+            },
+            "mobile_work_zone_present": {
+              "type": "string",
+              "description": "*Yes/No designation (Maintenance activities such as plowing, salting, striping, etc.)"
+            },
+            "associated_id": {
+              "type": "string",
+              "description": "*Another event that is active in the same location such as a work zone or incident."
+            }
+          }
+        }
+      ],
+      "description": "Describes an incident event including where, when, and what activities are taking place around an incident."
+    },
+    "PlannedSpecialEvent": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/EventDetails"
+        },
+        {
+          "required": [
+            "start_date",
+            "end_date",
+            "location_method",
+            "planned_special_event_type"
+          ],
+          "properties": {
+            "core_details": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/EventCoreDetails"
+                },
+                {
+                  "properties": {
+                    "event_type": {
+                      "const": "Planned Special Event"
+                    }
+                  }
+                }
+              ]
+            },
+            "planned_special_event_type": {
+              "type": "string",
+              "description": "*Type of Incident (i.e., sporting event, parade, eclipse, protests, motorcades)"
+            },
+            "planned_special_event_name": {
+              "type": "string",
+              "description": "*Name of Event (i.e., 2026 FIFA World Cup, Albuquerque International Balloon Fiesta, Sturgis Motorcycle Rally, Kentucky Derby)"
+            },
+            "traveler_impact": {
+              "type": "string",
+              "description": "*A text description of the impacts to the traveling public (i.e., closure, slow moving traffic)."
+            },
+            "traveler_restrictions": {
+              "type": "string",
+              "description": "*A text description of restrictions applied to the traveling public (i.e., speed limit, detour)."
+            },
+            "traveler_advisory": {
+              "type": "string",
+              "description": "*A text description of best practices to safely navigate the planned special event (i.e., reroute or delay trip)."
+            },
+            "mobile_work_zone_present": {
+              "type": "string",
+              "description": "*Yes/No designation (Maintenance activities such as plowing, salting, striping, etc.)"
+            },
+            "associated_id": {
+              "type": "string",
+              "description": "*Another event that is active in the same location such as a work zone or incident."
+            }
+          }
+        }
+      ],
+      "description": "Describes a planned special event including where, when, and what activities are taking place around an incident."
+    },
+    "RoadWeatherEvent": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/EventDetails"
+        },
+        {
+          "required": [
+            "is_start_position_verified",
+            "is_end_position_verified",
+            "start_date",
+            "end_date",
+            "location_method",
+            "road_weather_type"
+          ],
+          "properties": {
+            "core_details": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/EventCoreDetails"
+                },
+                {
+                  "properties": {
+                    "event_type": {
+                      "const": "Road Weather"
+                    }
+                  }
+                }
+              ]
+            },
+            "road_weather_type": {
+              "type": "string",
+              "description": "*Type of Weather event (i.e., high winds, heavy precipitation, frozen precipitation)"
+            },
+            "lanes_affected_amount": {
+              "type": "string",
+              "description": "*Number of lanes affected"
+            },
+            "lanes_affected_numbered": {
+              "type": "string",
+              "description": "*Specific lanes affected: The position of a lane in sequence on the roadway. This value is an index indicating the order of all the lanes for a road event, starting with 1 for the left-most lane."
+            },
+            "lanes_affected_text": {
+              "type": "string",
+              "description": "*A text description of the lanes affected or that will be affected."
+            },
+            "lanes_affected_status": {
+              "type": "string",
+              "description": "*Status of the lane for the traveling public. See enumeration of Lane Status below."
+            },
+            "lanes_affected_type": {
+              "type": "string",
+              "description": "*An indication of the type of lane or shoulder. See Enumeration of Lane Type below."
+            },
+            "detour_active": {
+              "type": "string",
+              "description": "*Yes/No designation."
+            },
+            "road_weather_impact": {
+              "type": "string",
+              "description": "*A text description of the road weather impacts affecting the roadway."
+            },
+            "road_weather_restrictions": {
+              "type": "string",
+              "description": "*A text description of restrictions applied to the traveling public (i.e., chains, tires, speed limit)"
+            },
+            "road_weather_advisory": {
+              "type": "string",
+              "description": "*A text description of future (forecasted) road weather impacts that may affect the roadway (i.e., high winds, rain to freezing rain, white out conditions, fog, refreeze)."
+            },
+            "mobile_work_zone_present": {
+              "type": "string",
+              "description": "*Yes/No designation (Maintenance activities such as plowing, salting, striping, etc.)"
+            },
+            "associated_id": {
+              "type": "string",
+              "description": "*Another event that is active in the same location such as a work zone or incident."
+            },
+            "national_weather_service_warning": {
+              "type": "string",
+              "description": "*Publish NWS warnings with link such as flash flood, snow squall, blizzard, severe weather/thunderstorms"
+            }
+          }
+        }
+      ],
+      "description": "Describes a road weather event including where, when, and what activities are taking place around an incident."
+    },
+    "DetourRoadEvent": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/EventDetails"
+        },
+        {
+          "required": [
+            "start_date",
+            "end_date",
+            "is_start_date_verified",
+            "is_end_date_verified",
+            "incident_type"
+          ],
+          "properties": {
+            "core_details": {
+              "allOf": [
+                {
+                  "$ref": "#/definitions/EventCoreDetails"
+                },
+                {
+                  "properties": {
+                    "event_type": {
+                      "const": "Detour"
+                    }
+                  }
+                }
+              ]
+            },
+            "incident_type": {
+              "type": "string",
+              "description": "*Type of Incident (i.e., crash, HAZMAT spill, object(s) on roadway, disabled vehicle, wildfire, emergency response, road closure)"
+            },
+            "emergency_response_on_scene": {
+              "type": "string",
+              "description": "*A designation of the presence of emergency responders at the scene. See enumeration of Emergency Response On-Scene below."
+            },
+            "presence_of_detour_signs": {
+              "type": "string",
+              "description": "*Yes/No designation."
+            },
+            "traveler_restrictions": {
+              "type": "string",
+              "description": "*A text description of restrictions applied to the traveling public (i.e., speed limit, detour)."
+            },
+            "traveler_information": {
+              "type": "string",
+              "description": "*A text description of facility access on detour route (i.e., parking, rest areas, fuel)."
+            },
+            "mobile_work_zone_present": {
+              "type": "string",
+              "description": "*Yes/No designation (Maintenance activities such as plowing, salting, striping, etc.)"
+            },
+            "associated_id": {
+              "type": "string",
+              "description": "*Another event that is active in the same location such as a work zone or incident."
+            }
+          }
+        }
+      ],
+      "description": "Describes a detour on a roadway."
+    },
+    "EventCoreDetails": {
+      "type": "object",
+      "required": [
+        "data_source_id",
+        "event_type",
+        "road_names",
+        "direction"
+      ],
+      "properties": {
+        "data_source_id": {
+          "type": "string",
+          "description": "Identifies the data source from which the event data is sourced from."
+        },
+        "event_type": {
+          "$ref": "#/definitions/EventType"
+        },
+        "related_events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/RelatedEvent"
+          },
+          "description": "A list describing one or more road events which are related to this road event, such as a work zone project it is part of or another road event that occurs before or after it in sequence."
+        },
+        "road_names": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          },
+          "description": "A list of publicly known names of the road on which the event occurs. This may include the road number designated by a jurisdiction such as a county, state or interstate (e.g., I-5, VT 133)."
+        },
+        "direction": {
+          "$ref": "LocationsSchema.json#/definitions/Direction"
+        },
+        "name": {
+          "type": "string",
+          "description": "A human-readable name for the road event."
+        },
+        "description": {
+          "type": "string",
+          "description": "Short free text description of the road event."
+        },
+        "creation_date": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The UTC date and time (formatted according to RFC 3339, Section 5.6) when the road event was created (e.g., 2020-11-03T19:37:00Z)."
+        },
+        "update_date": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The UTC date and time (formatted according to RFC 3339, Section 5.6) when any information in the RoadEventFeature (including child objects) that the RoadEventCoreDetails applies to was most recently updated or confirmed as up to date."
+        }
+      },
+      "description": "The core details of an event occurring on a roadway (i.e., a incident, planned special event, road weather, or detour event) that is shared by all types of events."
+    },
+    "RelatedEvent": {
+      "type": "object",
+      "required": [
+        "type",
+        "related_event_id"
+      ],
+      "properties": {
+        "type": {
+          "$ref": "#/definitions/RelatedEventType",
+          "description": "The type of event being identified, such as work zone, detour, incident, road weather, or planned special event."
+        },
+        "related_event_id": {
+          "type": "string",
+          "description": "The identifier for the related event by the type property."
+        }
+      },
+      "description": "Describes additional events occuring in or around an exisitng event."
+    },
+    "Lane": {
+      "type": "object",
+      "required": [
+        "order",
+        "status",
+        "type"
+      ],
+      "properties": {
+        "order": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The position (index) of the lane in sequence on the roadway, where '1' represents the left-most lane or shoulder."
+        },
+        "status": {
+          "$ref": "#/definitions/LaneStatus"
+        },
+        "type": {
+          "$ref": "#/definitions/LaneType"
+        },
+        "restrictions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Restriction"
+          },
+          "description": "A list of zero or more restrictions specific to the lane."
+        }
+      },
+      "description": "An individual lane within a road event."
+    },
+    "Restriction": {
+      "type": "object",
+      "required": [
+        "type",
+        "unit"
+      ],
+      "properties": {
+        "type": {
+          "$ref": "#/definitions/RestrictionType"
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "$ref": "#/definitions/UnitOfMeasurement"
+        }
+      },
+      "description": "A restriction on a roadway or lane, including type and value."
+    },
+    "Camera": {
+      "$ref": "CameraSchema.json#/definitions/Camera"
+    },
+    "EventType": {
+      "type": "string",
+      "enum": [
+        "Incident",
+        "Planned Special Event",
+        "Road Weather",
+        "Detour"
+      ],
+      "description": "The type of event."
+    },
+    "IncidentEventType": {
+      "type": "string",
+      "enum": [
+        "traffic conditions",
+        "crash",
+        "closures",
+        "roadwork",
+        "obstruction",
+        "unusual driving",
+        "mobile situation",
+        "restriction class",
+        "disasters",
+        "disturbances",
+        "winter driving restrictions"
+      ],
+      "description": "The type of Incident event."
+    },
+    "IncidentEventStatus": {
+      "type": "string",
+      "enum": [
+        "open",
+        "confirmed",
+        "updated",
+        "ended"
+      ],
+      "description": "The type of Incident Event Status."
+    },
+    "VehicleLaneImpact": {
+      "type": "string",
+      "enum": [
+        "all-lanes-closed",
+        "some-lanes-closed",
+        "all-lanes-open",
+        "alternating-one-way",
+        "some-lanes-closed-merge-left",
+        "some-lanes-closed-merge-right",
+        "all-lanes-open-shift-left",
+        "all-lanes-open-shift-right",
+        "some-lanes-closed-split",
+        "flagging",
+        "temporary-traffic-signal",
+        "unknown"
+      ],
+      "description": "The impact to vehicular lanes along a single road in a single direction."
+    },
+    "RestrictionType": {
+      "type": "string",
+      "enum": [
+        "local-access-only",
+        "no-trucks",
+        "travel-peak-hours-only",
+        "hov-3",
+        "hov-2",
+        "no-parking",
+        "reduced-width",
+        "reduced-height",
+        "reduced-length",
+        "reduced-weight",
+        "axle-load-limit",
+        "gross-weight-limit",
+        "towing-prohibited",
+        "permitted-oversize-loads-prohibited",
+        "no-passing",
+        "reduced-speed",
+        "chains-required"
+      ],
+      "description": "The type of vehicle restriction on a roadway."
+    },
+    "LaneStatus": {
+      "type": "string",
+      "enum": [
+        "open",
+        "closed",
+        "shift-left",
+        "shift-right",
+        "merge-left",
+        "merge-right",
+        "alternating-flow"
+      ],
+      "description": "The status of the lane for the traveling public."
+    },
+    "LaneType": {
+      "type": "string",
+      "enum": [
+        "general",
+        "exit-lane",
+        "exit-ramp",
+        "entrance-lane",
+        "entrance-ramp",
+        "sidewalk",
+        "bike-lane",
+        "shoulder",
+        "parking",
+        "median",
+        "two-way-center-turn-lane"
+      ],
+      "description": "An indication of the type of lane or shoulder."
+    },
+    "UnitOfMeasurement": {
+      "type": "string",
+      "enum": [
+        "feet",
+        "inches",
+        "centimeters",
+        "pounds",
+        "tons",
+        "kilograms",
+        "miles",
+        "kilometers"
+      ],
+      "description": "Unit of measurement, used when providing a unit to accompany a value."
+    },
+    "RelatedEventType": {
+      "type": "string",
+      "enum": [
+        "work_zone",
+        "incident",
+        "road_weather",
+        "detour",
+        "planned_special_event"
+      ],
+      "description": "Describes how a road event is related to the event that the RelatedEvent object occurs on."
+    },
+    "TypeOfWork": {
+      "type": "string"
+    }
+  }
+}

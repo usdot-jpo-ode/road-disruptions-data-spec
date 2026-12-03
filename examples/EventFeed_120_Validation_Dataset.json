@@ -1,0 +1,5153 @@
+{
+  "type": "FeatureCollection",
+  "feedInfo": {
+    "publisher": "Virginia Department of Transportation",
+    "contact_name": "Transportation Operations Center",
+    "contact_email": "operations@vdot.virginia.gov",
+    "published_frequency": 300,
+    "published_date_time": "2026-12-01T17:00:00Z",
+    "version": "1.1",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "id": "f47ac10b-58cc-4372-a567-0e02b2c3d481",
+    "data_sources": [
+      {
+        "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+        "organization_name": "Virginia Department of Transportation",
+        "collection_frequency": 60,
+        "collection_date_time": "2026-12-01T16:59:00Z"
+      }
+    ]
+  },
+  "features": [
+    {
+      "id": "12c34016-7392-4d6d-8404-339789d47e3e",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Incident 0",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T08:00:00Z",
+          "update_date": "2026-12-01T08:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T08:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.95076,
+          38.772504
+        ]
+      }
+    },
+    {
+      "id": "ff3c57de-b969-4eaf-8b4e-68fae2a21211",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "eastbound",
+          "name": "Special Event 1",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T08:05:00Z",
+          "update_date": "2026-12-01T08:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T08:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.3536285162542,
+              38.82411474114105
+            ],
+            [
+              -77.3436285162542,
+              38.82411474114105
+            ],
+            [
+              -77.3436285162542,
+              38.83411474114105
+            ],
+            [
+              -77.3536285162542,
+              38.83411474114105
+            ],
+            [
+              -77.3536285162542,
+              38.82411474114105
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "67b6ed79-d2d3-4a14-962b-5503c837e25e",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "southbound",
+          "name": "Weather Event 2",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T08:10:00Z",
+          "update_date": "2026-12-01T08:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T08:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.4044328368439,
+            39.006577414460814
+          ],
+          [
+            -77.3744328368439,
+            39.02657741446082
+          ]
+        ]
+      }
+    },
+    {
+      "id": "4910b031-ab71-45d4-9178-8d22c81be7bf",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "eastbound",
+          "name": "Detour 3",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T08:15:00Z",
+          "update_date": "2026-12-01T08:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T08:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.58168798935745,
+              38.964762702775445
+            ],
+            [
+              -77.56168798935745,
+              38.97476270277544
+            ]
+          ],
+          [
+            [
+              -77.56168798935745,
+              38.97476270277544
+            ],
+            [
+              -77.54168798935744,
+              38.994762702775446
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "1fb845f2-de3d-418e-addb-21d38d243ae2",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Incident 4",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T08:20:00Z",
+          "update_date": "2026-12-01T08:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T08:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.673334,
+          39.042991
+        ]
+      }
+    },
+    {
+      "id": "59f12dcb-22a3-4ef5-b326-e87c54c0a553",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 5",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T08:25:00Z",
+          "update_date": "2026-12-01T08:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T08:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 5"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.96249341266936,
+              38.752062173237526
+            ],
+            [
+              -76.95249341266936,
+              38.752062173237526
+            ],
+            [
+              -76.95249341266936,
+              38.762062173237524
+            ],
+            [
+              -76.96249341266936,
+              38.762062173237524
+            ],
+            [
+              -76.96249341266936,
+              38.752062173237526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "5473a2c4-e573-4ac3-a449-25e0ebc00af5",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 6",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T08:30:00Z",
+          "update_date": "2026-12-01T08:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T08:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.29909322031251,
+            38.88536453693985
+          ],
+          [
+            -77.26909322031251,
+            38.90536453693986
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b779899f-00ae-4202-86d1-7b3fc8f9d5a9",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "westbound",
+          "name": "Detour 7",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T08:35:00Z",
+          "update_date": "2026-12-01T08:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T08:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.10696714582316,
+              38.75117941715243
+            ],
+            [
+              -77.08696714582317,
+              38.76117941715243
+            ]
+          ],
+          [
+            [
+              -77.08696714582317,
+              38.76117941715243
+            ],
+            [
+              -77.06696714582316,
+              38.78117941715243
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "8eca33fa-e379-497b-85af-6a3a9de769d9",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 8",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T08:40:00Z",
+          "update_date": "2026-12-01T08:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T08:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.387957,
+          38.872943
+        ]
+      }
+    },
+    {
+      "id": "5986464a-c2ea-47fd-afb3-69d0d52349c2",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "eastbound",
+          "name": "Special Event 9",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T08:45:00Z",
+          "update_date": "2026-12-01T08:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T08:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 9"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.4593905415436,
+              38.940791426383655
+            ],
+            [
+              -77.4493905415436,
+              38.940791426383655
+            ],
+            [
+              -77.4493905415436,
+              38.95079142638365
+            ],
+            [
+              -77.4593905415436,
+              38.95079142638365
+            ],
+            [
+              -77.4593905415436,
+              38.940791426383655
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "071a63c5-ac03-4108-a72b-6ee1d962f504",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 10",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T08:50:00Z",
+          "update_date": "2026-12-01T08:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T08:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.20987755814522,
+            39.06665072632093
+          ],
+          [
+            -77.17987755814522,
+            39.08665072632093
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7f20d35f-3af5-4975-8fab-5d722798650d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Detour 11",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T08:55:00Z",
+          "update_date": "2026-12-01T08:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T08:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -76.92237155453451,
+              38.797902420795836
+            ],
+            [
+              -76.90237155453451,
+              38.807902420795834
+            ]
+          ],
+          [
+            [
+              -76.90237155453451,
+              38.807902420795834
+            ],
+            [
+              -76.8823715545345,
+              38.82790242079584
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a2632b43-6d43-4aa2-bec5-cf79da06774a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Incident 12",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T09:00:00Z",
+          "update_date": "2026-12-01T09:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T09:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.536061,
+          38.882465
+        ]
+      }
+    },
+    {
+      "id": "71adbb2a-a437-4c48-babd-315d27f2c99d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "westbound",
+          "name": "Special Event 13",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T09:05:00Z",
+          "update_date": "2026-12-01T09:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T09:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.96998825372275,
+              38.8018558322202
+            ],
+            [
+              -76.95998825372274,
+              38.8018558322202
+            ],
+            [
+              -76.95998825372274,
+              38.811855832220196
+            ],
+            [
+              -76.96998825372275,
+              38.811855832220196
+            ],
+            [
+              -76.96998825372275,
+              38.8018558322202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "4e4928b6-dcad-4b9b-9da7-088faeedba4f",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "eastbound",
+          "name": "Weather Event 14",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T09:10:00Z",
+          "update_date": "2026-12-01T09:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T09:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.99951681128114,
+            38.91899211717179
+          ],
+          [
+            -76.96951681128114,
+            38.93899211717179
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ef36f2fa-bd55-47ba-b1cf-3a7254bb6da3",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Detour 15",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T09:15:00Z",
+          "update_date": "2026-12-01T09:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T09:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.66578218799482,
+              38.824598669018805
+            ],
+            [
+              -77.64578218799483,
+              38.8345986690188
+            ]
+          ],
+          [
+            [
+              -77.64578218799483,
+              38.8345986690188
+            ],
+            [
+              -77.62578218799482,
+              38.854598669018806
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "eb16550a-b012-4ab3-9ee7-35a19e065f59",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Incident 16",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T09:20:00Z",
+          "update_date": "2026-12-01T09:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T09:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.52919,
+          39.10934
+        ]
+      }
+    },
+    {
+      "id": "5dddc3c8-a054-43f5-a44e-df827f1d65eb",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "eastbound",
+          "name": "Special Event 17",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T09:25:00Z",
+          "update_date": "2026-12-01T09:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T09:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 17"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.4605907655142,
+              38.93534087438829
+            ],
+            [
+              -77.45059076551419,
+              38.93534087438829
+            ],
+            [
+              -77.45059076551419,
+              38.945340874388286
+            ],
+            [
+              -77.4605907655142,
+              38.945340874388286
+            ],
+            [
+              -77.4605907655142,
+              38.93534087438829
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "9ea4a485-6839-4799-aa1d-a2086856fe15",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "northbound",
+          "name": "Weather Event 18",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T09:30:00Z",
+          "update_date": "2026-12-01T09:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T09:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.25937792674598,
+            39.18860227423119
+          ],
+          [
+            -77.22937792674598,
+            39.20860227423119
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cdaa7c6f-75d3-4012-83aa-b83658914f5c",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Detour 19",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T09:35:00Z",
+          "update_date": "2026-12-01T09:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T09:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.42631306103509,
+              38.87725124527362
+            ],
+            [
+              -77.40631306103509,
+              38.88725124527362
+            ]
+          ],
+          [
+            [
+              -77.40631306103509,
+              38.88725124527362
+            ],
+            [
+              -77.38631306103508,
+              38.90725124527362
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "46907c6b-db33-4643-b7b2-c42515aee8bf",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "southbound",
+          "name": "Incident 20",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T09:40:00Z",
+          "update_date": "2026-12-01T09:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T09:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.194798,
+          38.847646
+        ]
+      }
+    },
+    {
+      "id": "7f7d4a23-09d1-4f96-9ff6-eb7de3fb7d4d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "westbound",
+          "name": "Special Event 21",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T09:45:00Z",
+          "update_date": "2026-12-01T09:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T09:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 21"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.17355650181801,
+              39.15567201448797
+            ],
+            [
+              -77.16355650181801,
+              39.15567201448797
+            ],
+            [
+              -77.16355650181801,
+              39.16567201448797
+            ],
+            [
+              -77.17355650181801,
+              39.16567201448797
+            ],
+            [
+              -77.17355650181801,
+              39.15567201448797
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "379f7146-2b07-4e97-b88d-f2c1c17f683f",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "southbound",
+          "name": "Weather Event 22",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T09:50:00Z",
+          "update_date": "2026-12-01T09:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T09:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.9027391734779,
+            38.96461657417768
+          ],
+          [
+            -76.8727391734779,
+            38.984616574177686
+          ]
+        ]
+      }
+    },
+    {
+      "id": "5b4ac32d-2683-4188-a764-731f92c963bd",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "northbound",
+          "name": "Detour 23",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T09:55:00Z",
+          "update_date": "2026-12-01T09:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T09:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.5450903416779,
+              38.95313714424804
+            ],
+            [
+              -77.52509034167791,
+              38.96313714424804
+            ]
+          ],
+          [
+            [
+              -77.52509034167791,
+              38.96313714424804
+            ],
+            [
+              -77.5050903416779,
+              38.98313714424804
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a1a58ccc-c133-493c-9cc8-2945d1c7a1af",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 24",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T10:00:00Z",
+          "update_date": "2026-12-01T10:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T10:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.301206,
+          38.985572
+        ]
+      }
+    },
+    {
+      "id": "c5974e9d-7490-4440-be06-0722a338c586",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 25",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T10:05:00Z",
+          "update_date": "2026-12-01T10:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T10:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 25"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.64975158297986,
+              39.240704471506064
+            ],
+            [
+              -77.63975158297986,
+              39.240704471506064
+            ],
+            [
+              -77.63975158297986,
+              39.25070447150606
+            ],
+            [
+              -77.64975158297986,
+              39.25070447150606
+            ],
+            [
+              -77.64975158297986,
+              39.240704471506064
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "c519e35e-8ed8-4862-a09e-a0ebc8096a55",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "eastbound",
+          "name": "Weather Event 26",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T10:10:00Z",
+          "update_date": "2026-12-01T10:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T10:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.4925738683035,
+            38.7537230480122
+          ],
+          [
+            -77.4625738683035,
+            38.7737230480122
+          ]
+        ]
+      }
+    },
+    {
+      "id": "c2276436-253a-4b7f-bf0b-ab38eb8adabd",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Detour 27",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T10:15:00Z",
+          "update_date": "2026-12-01T10:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T10:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.17036685078057,
+              39.04990241135946
+            ],
+            [
+              -77.15036685078057,
+              39.05990241135946
+            ]
+          ],
+          [
+            [
+              -77.15036685078057,
+              39.05990241135946
+            ],
+            [
+              -77.13036685078056,
+              39.07990241135946
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7e83b1c7-6b00-4c02-902f-7589525bc142",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "southbound",
+          "name": "Incident 28",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T10:20:00Z",
+          "update_date": "2026-12-01T10:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T10:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.283694,
+          39.213711
+        ]
+      }
+    },
+    {
+      "id": "3be5b42f-c4e4-4294-b690-7de35eeb283b",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "northbound",
+          "name": "Special Event 29",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T10:25:00Z",
+          "update_date": "2026-12-01T10:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T10:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 29"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.58225532802962,
+              38.982309558356626
+            ],
+            [
+              -77.57225532802961,
+              38.982309558356626
+            ],
+            [
+              -77.57225532802961,
+              38.992309558356624
+            ],
+            [
+              -77.58225532802962,
+              38.992309558356624
+            ],
+            [
+              -77.58225532802962,
+              38.982309558356626
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "05b34990-738f-4aa2-874a-f4005d8f1849",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "southbound",
+          "name": "Weather Event 30",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T10:30:00Z",
+          "update_date": "2026-12-01T10:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T10:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.30719675113589,
+            38.79400335350982
+          ],
+          [
+            -77.27719675113589,
+            38.814003353509825
+          ]
+        ]
+      }
+    },
+    {
+      "id": "afbc8b55-4e64-45f3-9007-ecc12d7fe2cb",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Detour 31",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T10:35:00Z",
+          "update_date": "2026-12-01T10:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T10:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.3831664521978,
+              38.91762780728762
+            ],
+            [
+              -77.3631664521978,
+              38.92762780728762
+            ]
+          ],
+          [
+            [
+              -77.3631664521978,
+              38.92762780728762
+            ],
+            [
+              -77.34316645219779,
+              38.947627807287624
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bf0f7968-fa7b-435c-abfe-4d48e9dfb783",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "southbound",
+          "name": "Incident 32",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T10:40:00Z",
+          "update_date": "2026-12-01T10:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T10:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.208893,
+          38.853263
+        ]
+      }
+    },
+    {
+      "id": "74a39559-c2f0-43f1-bced-ee9f21177b94",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "eastbound",
+          "name": "Special Event 33",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T10:45:00Z",
+          "update_date": "2026-12-01T10:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T10:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 33"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.49131564310827,
+              39.18153393574959
+            ],
+            [
+              -77.48131564310826,
+              39.18153393574959
+            ],
+            [
+              -77.48131564310826,
+              39.19153393574959
+            ],
+            [
+              -77.49131564310827,
+              39.19153393574959
+            ],
+            [
+              -77.49131564310827,
+              39.18153393574959
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7066a9dd-5b3f-4e32-b23a-c16d74c0dbf5",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "eastbound",
+          "name": "Weather Event 34",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T10:50:00Z",
+          "update_date": "2026-12-01T10:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T10:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.18528779141305,
+            39.09400233576932
+          ],
+          [
+            -77.15528779141304,
+            39.11400233576932
+          ]
+        ]
+      }
+    },
+    {
+      "id": "2d910710-9b1e-4653-ab68-a37d45aa53e8",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "eastbound",
+          "name": "Detour 35",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T10:55:00Z",
+          "update_date": "2026-12-01T10:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T10:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.50010251017957,
+              39.00346670822719
+            ],
+            [
+              -77.48010251017958,
+              39.013466708227185
+            ]
+          ],
+          [
+            [
+              -77.48010251017958,
+              39.013466708227185
+            ],
+            [
+              -77.46010251017957,
+              39.03346670822719
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "3db37e52-ef1d-4886-89b0-15dec153661d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 36",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T11:00:00Z",
+          "update_date": "2026-12-01T11:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T11:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.556695,
+          38.924732
+        ]
+      }
+    },
+    {
+      "id": "b8dfa919-f62c-4c39-82b1-a9992951b345",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "northbound",
+          "name": "Special Event 37",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T11:05:00Z",
+          "update_date": "2026-12-01T11:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T11:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 37"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.48499096164987,
+              39.136330382002214
+            ],
+            [
+              -77.47499096164987,
+              39.136330382002214
+            ],
+            [
+              -77.47499096164987,
+              39.14633038200221
+            ],
+            [
+              -77.48499096164987,
+              39.14633038200221
+            ],
+            [
+              -77.48499096164987,
+              39.136330382002214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ce004d47-ba40-48bb-a43e-20312ba319bc",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 38",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T11:10:00Z",
+          "update_date": "2026-12-01T11:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T11:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.63680351141882,
+            39.015476850888035
+          ],
+          [
+            -77.60680351141882,
+            39.03547685088804
+          ]
+        ]
+      }
+    },
+    {
+      "id": "aacd2f5c-d888-458d-98e1-6adf354cf2ed",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Detour 39",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T11:15:00Z",
+          "update_date": "2026-12-01T11:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T11:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.19254071041017,
+              38.90496724592844
+            ],
+            [
+              -77.17254071041017,
+              38.91496724592844
+            ]
+          ],
+          [
+            [
+              -77.17254071041017,
+              38.91496724592844
+            ],
+            [
+              -77.15254071041016,
+              38.93496724592844
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "db2210ce-3028-4954-aae9-ac899dfea235",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Incident 40",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T11:20:00Z",
+          "update_date": "2026-12-01T11:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T11:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.481261,
+          39.039033
+        ]
+      }
+    },
+    {
+      "id": "2b0abd84-c3e5-4ee1-9c36-38dd3129ab55",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Special Event 41",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T11:25:00Z",
+          "update_date": "2026-12-01T11:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T11:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 41"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.65257925564661,
+              39.06833328108848
+            ],
+            [
+              -77.64257925564661,
+              39.06833328108848
+            ],
+            [
+              -77.64257925564661,
+              39.078333281088476
+            ],
+            [
+              -77.65257925564661,
+              39.078333281088476
+            ],
+            [
+              -77.65257925564661,
+              39.06833328108848
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "38be4ee2-25a0-4f9f-9ba1-0dd46e61b85b",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "northbound",
+          "name": "Weather Event 42",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T11:30:00Z",
+          "update_date": "2026-12-01T11:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T11:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.35639122413826,
+            38.783065348636946
+          ],
+          [
+            -77.32639122413826,
+            38.80306534863695
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b49a3164-9c2f-4438-ad2c-77c2acf31788",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "southbound",
+          "name": "Detour 43",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T11:35:00Z",
+          "update_date": "2026-12-01T11:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T11:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.19238727948637,
+              38.80468048021667
+            ],
+            [
+              -77.17238727948637,
+              38.814680480216666
+            ]
+          ],
+          [
+            [
+              -77.17238727948637,
+              38.814680480216666
+            ],
+            [
+              -77.15238727948636,
+              38.83468048021667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "607182ae-a34f-4960-aed1-ce641af3bd8e",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "westbound",
+          "name": "Incident 44",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T11:40:00Z",
+          "update_date": "2026-12-01T11:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T11:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.269344,
+          38.955857
+        ]
+      }
+    },
+    {
+      "id": "39d025fb-8691-4c8e-baa3-617ce1595a31",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 45",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T11:45:00Z",
+          "update_date": "2026-12-01T11:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T11:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 45"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.14439325801304,
+              39.11157367893675
+            ],
+            [
+              -77.13439325801303,
+              39.11157367893675
+            ],
+            [
+              -77.13439325801303,
+              39.12157367893675
+            ],
+            [
+              -77.14439325801304,
+              39.12157367893675
+            ],
+            [
+              -77.14439325801304,
+              39.11157367893675
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "498bbcef-50d5-442e-bff5-fb8c1bcd4fe5",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 46",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T11:50:00Z",
+          "update_date": "2026-12-01T11:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T11:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.23158877307205,
+            39.12703236297181
+          ],
+          [
+            -77.20158877307205,
+            39.147032362971814
+          ]
+        ]
+      }
+    },
+    {
+      "id": "2a378a94-4c60-4c54-b1b2-b0c15bd91924",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Detour 47",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T11:55:00Z",
+          "update_date": "2026-12-01T11:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T11:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.06261497671424,
+              39.039148883604135
+            ],
+            [
+              -77.04261497671425,
+              39.04914888360413
+            ]
+          ],
+          [
+            [
+              -77.04261497671425,
+              39.04914888360413
+            ],
+            [
+              -77.02261497671424,
+              39.069148883604136
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "12cb975c-556e-4c35-bea7-40347ae63362",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Incident 48",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T12:00:00Z",
+          "update_date": "2026-12-01T12:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T12:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.277395,
+          38.976644
+        ]
+      }
+    },
+    {
+      "id": "db3333f5-b310-492b-9b0c-224118c08d74",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "eastbound",
+          "name": "Special Event 49",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T12:05:00Z",
+          "update_date": "2026-12-01T12:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T12:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 49"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.18998177181692,
+              38.82155127092578
+            ],
+            [
+              -77.17998177181691,
+              38.82155127092578
+            ],
+            [
+              -77.17998177181691,
+              38.83155127092578
+            ],
+            [
+              -77.18998177181692,
+              38.83155127092578
+            ],
+            [
+              -77.18998177181692,
+              38.82155127092578
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a1452111-d2e6-4543-8599-13018e9febc3",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Weather Event 50",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T12:10:00Z",
+          "update_date": "2026-12-01T12:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T12:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.25123745921857,
+            39.07596711424545
+          ],
+          [
+            -77.22123745921857,
+            39.095967114245454
+          ]
+        ]
+      }
+    },
+    {
+      "id": "89c91e65-42da-4eb0-a223-1d33f355f4a1",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Detour 51",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T12:15:00Z",
+          "update_date": "2026-12-01T12:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T12:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.2862851376444,
+              39.13447390427209
+            ],
+            [
+              -77.2662851376444,
+              39.14447390427209
+            ]
+          ],
+          [
+            [
+              -77.2662851376444,
+              39.14447390427209
+            ],
+            [
+              -77.24628513764439,
+              39.16447390427209
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "3df90087-6701-4aec-87ff-780b038b36e9",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 52",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T12:20:00Z",
+          "update_date": "2026-12-01T12:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T12:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.99158,
+          38.945751
+        ]
+      }
+    },
+    {
+      "id": "fe67cecc-c2fb-481f-aed5-0e7065bfd3da",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Special Event 53",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T12:25:00Z",
+          "update_date": "2026-12-01T12:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T12:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 53"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.28037391532678,
+              39.06609262543081
+            ],
+            [
+              -77.27037391532677,
+              39.06609262543081
+            ],
+            [
+              -77.27037391532677,
+              39.07609262543081
+            ],
+            [
+              -77.28037391532678,
+              39.07609262543081
+            ],
+            [
+              -77.28037391532678,
+              39.06609262543081
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bf2cc2ec-a2c7-4ac5-92ce-55ef4e4027ef",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "northbound",
+          "name": "Weather Event 54",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T12:30:00Z",
+          "update_date": "2026-12-01T12:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T12:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.2676154115277,
+            39.07905346691121
+          ],
+          [
+            -77.2376154115277,
+            39.099053466911215
+          ]
+        ]
+      }
+    },
+    {
+      "id": "67d7e8d5-ea63-419c-bae9-b67d49ad809a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Detour 55",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T12:35:00Z",
+          "update_date": "2026-12-01T12:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T12:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.09856900410313,
+              39.15012167112459
+            ],
+            [
+              -77.07856900410313,
+              39.160121671124585
+            ]
+          ],
+          [
+            [
+              -77.07856900410313,
+              39.160121671124585
+            ],
+            [
+              -77.05856900410312,
+              39.18012167112459
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "667bc067-fcfe-46b5-afb7-00556e5281d8",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Incident 56",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T12:40:00Z",
+          "update_date": "2026-12-01T12:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T12:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.545971,
+          39.125907
+        ]
+      }
+    },
+    {
+      "id": "6f37148d-bac5-4d75-b0ad-573e884defac",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "eastbound",
+          "name": "Special Event 57",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T12:45:00Z",
+          "update_date": "2026-12-01T12:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T12:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 57"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.33607012477974,
+              38.98961006147537
+            ],
+            [
+              -77.32607012477973,
+              38.98961006147537
+            ],
+            [
+              -77.32607012477973,
+              38.999610061475366
+            ],
+            [
+              -77.33607012477974,
+              38.999610061475366
+            ],
+            [
+              -77.33607012477974,
+              38.98961006147537
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "1d17bc2d-f697-49ec-83b0-950fe3d4fa82",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 58",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T12:50:00Z",
+          "update_date": "2026-12-01T12:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T12:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.68044349753754,
+            39.070292037587556
+          ],
+          [
+            -77.65044349753754,
+            39.09029203758756
+          ]
+        ]
+      }
+    },
+    {
+      "id": "977af068-ba92-4a0d-9d09-7340af9fd5a5",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "eastbound",
+          "name": "Detour 59",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T12:55:00Z",
+          "update_date": "2026-12-01T12:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T12:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.60269113509024,
+              39.05819608411466
+            ],
+            [
+              -77.58269113509024,
+              39.06819608411466
+            ]
+          ],
+          [
+            [
+              -77.58269113509024,
+              39.06819608411466
+            ],
+            [
+              -77.56269113509023,
+              39.088196084114664
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7d95227b-1f25-4291-aff6-61d5fe04aaa8",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Incident 60",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T13:00:00Z",
+          "update_date": "2026-12-01T13:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T13:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.326305,
+          39.043084
+        ]
+      }
+    },
+    {
+      "id": "a5d348af-4290-4a32-ac0f-f388e6a59225",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Special Event 61",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T13:05:00Z",
+          "update_date": "2026-12-01T13:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T13:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 61"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.64669385631674,
+              39.14749710976086
+            ],
+            [
+              -77.63669385631674,
+              39.14749710976086
+            ],
+            [
+              -77.63669385631674,
+              39.15749710976086
+            ],
+            [
+              -77.64669385631674,
+              39.15749710976086
+            ],
+            [
+              -77.64669385631674,
+              39.14749710976086
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "4faa13e9-38cc-46b9-b21e-9dbbfc779c9a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 62",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T13:10:00Z",
+          "update_date": "2026-12-01T13:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T13:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.37177752643926,
+            39.23731373604719
+          ],
+          [
+            -77.34177752643926,
+            39.257313736047195
+          ]
+        ]
+      }
+    },
+    {
+      "id": "e5a5fcca-2faf-4281-a072-37c65b5b310a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Detour 63",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T13:15:00Z",
+          "update_date": "2026-12-01T13:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T13:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.02914994837792,
+              38.847113869396864
+            ],
+            [
+              -77.00914994837792,
+              38.85711386939686
+            ]
+          ],
+          [
+            [
+              -77.00914994837792,
+              38.85711386939686
+            ],
+            [
+              -76.98914994837791,
+              38.877113869396865
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "094a221b-b09d-4b88-8a20-e3b10b69d709",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "northbound",
+          "name": "Incident 64",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T13:20:00Z",
+          "update_date": "2026-12-01T13:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T13:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.417688,
+          38.77722
+        ]
+      }
+    },
+    {
+      "id": "d5924f56-1f06-4658-bd70-6fdf24a0610a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 65",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T13:25:00Z",
+          "update_date": "2026-12-01T13:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T13:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 65"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0464485821853,
+              39.149139582400196
+            ],
+            [
+              -77.0364485821853,
+              39.149139582400196
+            ],
+            [
+              -77.0364485821853,
+              39.15913958240019
+            ],
+            [
+              -77.0464485821853,
+              39.15913958240019
+            ],
+            [
+              -77.0464485821853,
+              39.149139582400196
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "2062ca9b-eb15-43d3-a292-21fcf33baec5",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Weather Event 66",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T13:30:00Z",
+          "update_date": "2026-12-01T13:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T13:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.25533910706723,
+            39.03882296682219
+          ],
+          [
+            -77.22533910706723,
+            39.05882296682219
+          ]
+        ]
+      }
+    },
+    {
+      "id": "3a0c57b8-2666-48cc-952b-689b6ea52d6d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Detour 67",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T13:35:00Z",
+          "update_date": "2026-12-01T13:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T13:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.61822744086047,
+              38.861457285223665
+            ],
+            [
+              -77.59822744086047,
+              38.87145728522366
+            ]
+          ],
+          [
+            [
+              -77.59822744086047,
+              38.87145728522366
+            ],
+            [
+              -77.57822744086046,
+              38.891457285223666
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "0e3b954a-f188-4dc5-bed9-0320565c44f2",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 68",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T13:40:00Z",
+          "update_date": "2026-12-01T13:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T13:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.309503,
+          38.955934
+        ]
+      }
+    },
+    {
+      "id": "2b1edc68-284e-4454-9706-ff549718d898",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 69",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T13:45:00Z",
+          "update_date": "2026-12-01T13:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T13:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 69"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.33569122780862,
+              39.24010886975555
+            ],
+            [
+              -77.32569122780862,
+              39.24010886975555
+            ],
+            [
+              -77.32569122780862,
+              39.25010886975555
+            ],
+            [
+              -77.33569122780862,
+              39.25010886975555
+            ],
+            [
+              -77.33569122780862,
+              39.24010886975555
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "720ef713-a2e1-47c6-b152-c479f930a2e7",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 70",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T13:50:00Z",
+          "update_date": "2026-12-01T13:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T13:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.93774534613154,
+            38.93360624544022
+          ],
+          [
+            -76.90774534613153,
+            38.95360624544022
+          ]
+        ]
+      }
+    },
+    {
+      "id": "485dce1e-2c5a-4e1a-ab72-2f1c9c976f98",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "southbound",
+          "name": "Detour 71",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T13:55:00Z",
+          "update_date": "2026-12-01T13:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T13:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.09690943984842,
+              38.830341889820275
+            ],
+            [
+              -77.07690943984842,
+              38.84034188982027
+            ]
+          ],
+          [
+            [
+              -77.07690943984842,
+              38.84034188982027
+            ],
+            [
+              -77.05690943984841,
+              38.860341889820276
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "6d8e562a-8f3e-40a0-bbe2-4e3bc942aa84",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "northbound",
+          "name": "Incident 72",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T14:00:00Z",
+          "update_date": "2026-12-01T14:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T14:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.625023,
+          39.157788
+        ]
+      }
+    },
+    {
+      "id": "a3fc4ac5-fe6c-4dd0-a1d1-4344bc521dd9",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Special Event 73",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T14:05:00Z",
+          "update_date": "2026-12-01T14:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T14:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 73"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0671176016184,
+              39.16566691506891
+            ],
+            [
+              -77.0571176016184,
+              39.16566691506891
+            ],
+            [
+              -77.0571176016184,
+              39.17566691506891
+            ],
+            [
+              -77.0671176016184,
+              39.17566691506891
+            ],
+            [
+              -77.0671176016184,
+              39.16566691506891
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "1066c94d-1e27-484b-88c0-c5b78450305a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 74",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T14:10:00Z",
+          "update_date": "2026-12-01T14:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T14:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.53727603006158,
+            39.21454644863127
+          ],
+          [
+            -77.50727603006158,
+            39.23454644863127
+          ]
+        ]
+      }
+    },
+    {
+      "id": "aad947db-db2b-4109-a82c-6de10940851e",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "northbound",
+          "name": "Detour 75",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T14:15:00Z",
+          "update_date": "2026-12-01T14:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T14:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.2695034764122,
+              38.812858201909336
+            ],
+            [
+              -77.2495034764122,
+              38.822858201909334
+            ]
+          ],
+          [
+            [
+              -77.2495034764122,
+              38.822858201909334
+            ],
+            [
+              -77.22950347641219,
+              38.84285820190934
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a0d8589b-de61-44dc-8712-24edcdb3871d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 76",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T14:20:00Z",
+          "update_date": "2026-12-01T14:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T14:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.366667,
+          38.753219
+        ]
+      }
+    },
+    {
+      "id": "687b987a-8cfd-477c-81d2-f6a007b813cd",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 77",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T14:25:00Z",
+          "update_date": "2026-12-01T14:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T14:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 77"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.52978968818744,
+              39.23319558032954
+            ],
+            [
+              -77.51978968818743,
+              39.23319558032954
+            ],
+            [
+              -77.51978968818743,
+              39.24319558032954
+            ],
+            [
+              -77.52978968818744,
+              39.24319558032954
+            ],
+            [
+              -77.52978968818744,
+              39.23319558032954
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "8df17512-d1df-43ab-a57d-e999adc8bb92",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "northbound",
+          "name": "Weather Event 78",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T14:30:00Z",
+          "update_date": "2026-12-01T14:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T14:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.06512325326368,
+            38.96148721428333
+          ],
+          [
+            -77.03512325326368,
+            38.981487214283334
+          ]
+        ]
+      }
+    },
+    {
+      "id": "73b925f7-1b48-44ba-91c2-ee5e7d4e3a47",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "northbound",
+          "name": "Detour 79",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T14:35:00Z",
+          "update_date": "2026-12-01T14:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T14:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.5655053114252,
+              39.15281203899977
+            ],
+            [
+              -77.5455053114252,
+              39.16281203899977
+            ]
+          ],
+          [
+            [
+              -77.5455053114252,
+              39.16281203899977
+            ],
+            [
+              -77.52550531142519,
+              39.18281203899977
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fc8d69a3-7c6f-453a-9de8-9f563cfaa321",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "southbound",
+          "name": "Incident 80",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T14:40:00Z",
+          "update_date": "2026-12-01T14:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T14:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.974466,
+          38.806778
+        ]
+      }
+    },
+    {
+      "id": "458853f3-f291-4380-9237-35759cb412fd",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 81",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T14:45:00Z",
+          "update_date": "2026-12-01T14:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T14:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 81"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.60760078314624,
+              39.04577996718523
+            ],
+            [
+              -77.59760078314623,
+              39.04577996718523
+            ],
+            [
+              -77.59760078314623,
+              39.05577996718523
+            ],
+            [
+              -77.60760078314624,
+              39.05577996718523
+            ],
+            [
+              -77.60760078314624,
+              39.04577996718523
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "54620bc3-93fd-41b2-ad18-1df03cf7e7df",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "southbound",
+          "name": "Weather Event 82",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T14:50:00Z",
+          "update_date": "2026-12-01T14:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T14:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.67852245889426,
+            39.14623283819128
+          ],
+          [
+            -77.64852245889426,
+            39.166232838191284
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7ea8ee07-d059-4ed6-9f9c-964d91f48a41",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "northbound",
+          "name": "Detour 83",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T14:55:00Z",
+          "update_date": "2026-12-01T14:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T14:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.24506934987579,
+              39.066189103848735
+            ],
+            [
+              -77.2250693498758,
+              39.07618910384873
+            ]
+          ],
+          [
+            [
+              -77.2250693498758,
+              39.07618910384873
+            ],
+            [
+              -77.20506934987579,
+              39.09618910384874
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b7674797-7e84-40e4-93c2-0c2a06e9e6ee",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "westbound",
+          "name": "Incident 84",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T15:00:00Z",
+          "update_date": "2026-12-01T15:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T15:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.135122,
+          38.793424
+        ]
+      }
+    },
+    {
+      "id": "566dd32f-61c9-4d86-b147-f67b4c64efc7",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "northbound",
+          "name": "Special Event 85",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T15:05:00Z",
+          "update_date": "2026-12-01T15:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T15:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 85"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.287755435649,
+              38.86686333943187
+            ],
+            [
+              -77.277755435649,
+              38.86686333943187
+            ],
+            [
+              -77.277755435649,
+              38.87686333943187
+            ],
+            [
+              -77.287755435649,
+              38.87686333943187
+            ],
+            [
+              -77.287755435649,
+              38.86686333943187
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "337b6f6e-e6d1-470d-b507-f1700c432cbd",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Weather Event 86",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T15:10:00Z",
+          "update_date": "2026-12-01T15:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T15:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.60902532952053,
+            38.896410137819835
+          ],
+          [
+            -77.57902532952053,
+            38.91641013781984
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ceb8d1b8-ac29-4dfe-8916-0dbe42c8fe55",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Detour 87",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T15:15:00Z",
+          "update_date": "2026-12-01T15:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T15:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.33750908262053,
+              39.04980369359883
+            ],
+            [
+              -77.31750908262053,
+              39.05980369359883
+            ]
+          ],
+          [
+            [
+              -77.31750908262053,
+              39.05980369359883
+            ],
+            [
+              -77.29750908262052,
+              39.07980369359883
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "45e8f189-4d82-497c-a105-b4564c3c70ca",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "northbound",
+          "name": "Incident 88",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T15:20:00Z",
+          "update_date": "2026-12-01T15:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T15:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.210426,
+          39.195234
+        ]
+      }
+    },
+    {
+      "id": "eab6310b-fa16-41cf-9926-f1ef846048dd",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Special Event 89",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T15:25:00Z",
+          "update_date": "2026-12-01T15:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T15:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 89"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.48966588637046,
+              39.227152803315235
+            ],
+            [
+              -77.47966588637046,
+              39.227152803315235
+            ],
+            [
+              -77.47966588637046,
+              39.23715280331523
+            ],
+            [
+              -77.48966588637046,
+              39.23715280331523
+            ],
+            [
+              -77.48966588637046,
+              39.227152803315235
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "2a1bbfcc-7fdd-441c-86fc-9df4291260c4",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "eastbound",
+          "name": "Weather Event 90",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T15:30:00Z",
+          "update_date": "2026-12-01T15:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T15:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.91034742777835,
+            38.781017561267525
+          ],
+          [
+            -76.88034742777835,
+            38.80101756126753
+          ]
+        ]
+      }
+    },
+    {
+      "id": "65e31f6b-dced-4149-9e26-8b6fe0365b12",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "westbound",
+          "name": "Detour 91",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T15:35:00Z",
+          "update_date": "2026-12-01T15:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T15:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.03947625080717,
+              39.10610504493884
+            ],
+            [
+              -77.01947625080717,
+              39.11610504493884
+            ]
+          ],
+          [
+            [
+              -77.01947625080717,
+              39.11610504493884
+            ],
+            [
+              -76.99947625080716,
+              39.136105044938844
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "4cad3155-386e-4cad-9e83-f112ac6eade7",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "southbound",
+          "name": "Incident 92",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T15:40:00Z",
+          "update_date": "2026-12-01T15:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T15:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3488,
+          38.847714
+        ]
+      }
+    },
+    {
+      "id": "0dcf8fef-760a-4888-9cce-811bb0b393e3",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "northbound",
+          "name": "Special Event 93",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T15:45:00Z",
+          "update_date": "2026-12-01T15:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T15:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 93"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00731485913525,
+              38.927713466911044
+            ],
+            [
+              -76.99731485913524,
+              38.927713466911044
+            ],
+            [
+              -76.99731485913524,
+              38.93771346691104
+            ],
+            [
+              -77.00731485913525,
+              38.93771346691104
+            ],
+            [
+              -77.00731485913525,
+              38.927713466911044
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "93e052a3-d5dc-4b31-b5ea-50bf3f77eeb0",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "southbound",
+          "name": "Weather Event 94",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T15:50:00Z",
+          "update_date": "2026-12-01T15:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T15:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.53750240091706,
+            38.88000650212348
+          ],
+          [
+            -77.50750240091706,
+            38.90000650212348
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7201c624-0305-46ea-afca-5b70877fe147",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "northbound",
+          "name": "Detour 95",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T15:55:00Z",
+          "update_date": "2026-12-01T15:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T15:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.31167381692659,
+              38.916717639149496
+            ],
+            [
+              -77.29167381692659,
+              38.926717639149494
+            ]
+          ],
+          [
+            [
+              -77.29167381692659,
+              38.926717639149494
+            ],
+            [
+              -77.27167381692658,
+              38.9467176391495
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ecba1e10-e7a8-4cc3-ad11-a962534a437b",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Incident 96",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T16:00:00Z",
+          "update_date": "2026-12-01T16:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T16:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.512306,
+          39.171115
+        ]
+      }
+    },
+    {
+      "id": "6e177c49-837a-4064-8e75-13dd1a1f3f36",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 97",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T16:05:00Z",
+          "update_date": "2026-12-01T16:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T16:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 97"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.64677260375906,
+              38.76251032197439
+            ],
+            [
+              -77.63677260375906,
+              38.76251032197439
+            ],
+            [
+              -77.63677260375906,
+              38.77251032197439
+            ],
+            [
+              -77.64677260375906,
+              38.77251032197439
+            ],
+            [
+              -77.64677260375906,
+              38.76251032197439
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "9cffd695-8364-4ee6-a790-8650e6a2e2a2",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "southbound",
+          "name": "Weather Event 98",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T16:10:00Z",
+          "update_date": "2026-12-01T16:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T16:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.63743915622335,
+            39.020084331864815
+          ],
+          [
+            -77.60743915622335,
+            39.04008433186482
+          ]
+        ]
+      }
+    },
+    {
+      "id": "d7a26c74-7333-43a3-83a7-4615421e10c1",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Detour 99",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T16:15:00Z",
+          "update_date": "2026-12-01T16:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T16:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.69568958995305,
+              39.04935051902385
+            ],
+            [
+              -77.67568958995305,
+              39.059350519023845
+            ]
+          ],
+          [
+            [
+              -77.67568958995305,
+              39.059350519023845
+            ],
+            [
+              -77.65568958995304,
+              39.07935051902385
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "e3de064d-4b7a-40df-ac68-4af0e1905000",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 100",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T16:20:00Z",
+          "update_date": "2026-12-01T16:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T16:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.145662,
+          38.862134
+        ]
+      }
+    },
+    {
+      "id": "ca1572e4-5f88-4687-821d-5ea771011db6",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Special Event 101",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T16:25:00Z",
+          "update_date": "2026-12-01T16:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T16:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 101"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09126018791247,
+              38.91177431520497
+            ],
+            [
+              -77.08126018791246,
+              38.91177431520497
+            ],
+            [
+              -77.08126018791246,
+              38.92177431520497
+            ],
+            [
+              -77.09126018791247,
+              38.92177431520497
+            ],
+            [
+              -77.09126018791247,
+              38.91177431520497
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "58638425-91b1-4d1b-84b0-658145e6917d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "eastbound",
+          "name": "Weather Event 102",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T16:30:00Z",
+          "update_date": "2026-12-01T16:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T16:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.66848970425139,
+            39.044368931107016
+          ],
+          [
+            -77.63848970425138,
+            39.06436893110702
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a0aa2f5c-4a21-427a-ab32-7251000c9a0d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "westbound",
+          "name": "Detour 103",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T16:35:00Z",
+          "update_date": "2026-12-01T16:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T16:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -76.91301345033501,
+              39.176773089660095
+            ],
+            [
+              -76.89301345033502,
+              39.18677308966009
+            ]
+          ],
+          [
+            [
+              -76.89301345033502,
+              39.18677308966009
+            ],
+            [
+              -76.87301345033501,
+              39.206773089660096
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b2b435e3-cfa9-4e2e-b1c7-24fcf9c61fef",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 104",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T16:40:00Z",
+          "update_date": "2026-12-01T16:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T16:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.120635,
+          38.814534
+        ]
+      }
+    },
+    {
+      "id": "b0172478-349f-4af5-b6b2-f2dbf0d77d08",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-66"
+          ],
+          "direction": "westbound",
+          "name": "Special Event 105",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T16:45:00Z",
+          "update_date": "2026-12-01T16:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T16:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 105"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.19975898559616,
+              39.06654482325643
+            ],
+            [
+              -77.18975898559616,
+              39.06654482325643
+            ],
+            [
+              -77.18975898559616,
+              39.07654482325643
+            ],
+            [
+              -77.19975898559616,
+              39.07654482325643
+            ],
+            [
+              -77.19975898559616,
+              39.06654482325643
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "c6d184ea-f3e2-4392-8ad2-2b9dfc965c0d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "northbound",
+          "name": "Weather Event 106",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T16:50:00Z",
+          "update_date": "2026-12-01T16:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T16:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.05428670301526,
+            39.04617459770451
+          ],
+          [
+            -77.02428670301526,
+            39.06617459770451
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7c9f6de0-4272-4844-b1dd-650e8eda7797",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Detour 107",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T16:55:00Z",
+          "update_date": "2026-12-01T16:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T16:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.15168334328429,
+              39.168535147747214
+            ],
+            [
+              -77.1316833432843,
+              39.17853514774721
+            ]
+          ],
+          [
+            [
+              -77.1316833432843,
+              39.17853514774721
+            ],
+            [
+              -77.11168334328428,
+              39.198535147747215
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f5ffbbbe-fea5-4943-97f1-7f2c199b288e",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "westbound",
+          "name": "Incident 108",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T17:00:00Z",
+          "update_date": "2026-12-01T17:00:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T17:00:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.952917,
+          39.067246
+        ]
+      }
+    },
+    {
+      "id": "ef75db07-9f4c-4585-be36-3f961e6f7167",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 109",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T17:05:00Z",
+          "update_date": "2026-12-01T17:05:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T17:05:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 109"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.66483277409658,
+              38.81078083596031
+            ],
+            [
+              -77.65483277409658,
+              38.81078083596031
+            ],
+            [
+              -77.65483277409658,
+              38.820780835960306
+            ],
+            [
+              -77.66483277409658,
+              38.820780835960306
+            ],
+            [
+              -77.66483277409658,
+              38.81078083596031
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "1f487798-0a4d-4cc1-bc1c-4471efda547a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "southbound",
+          "name": "Weather Event 110",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T17:10:00Z",
+          "update_date": "2026-12-01T17:10:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T17:10:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.33177303822514,
+            39.03053946990477
+          ],
+          [
+            -77.30177303822514,
+            39.05053946990477
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ce5cf072-765b-4f89-9e97-b6f8447238b9",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "eastbound",
+          "name": "Detour 111",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T17:15:00Z",
+          "update_date": "2026-12-01T17:15:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T17:15:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.50807452443449,
+              39.088180683965504
+            ],
+            [
+              -77.4880745244345,
+              39.0981806839655
+            ]
+          ],
+          [
+            [
+              -77.4880745244345,
+              39.0981806839655
+            ],
+            [
+              -77.46807452443448,
+              39.118180683965505
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "9c52fa15-d83f-4126-9cf5-08c629b04de9",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "northbound",
+          "name": "Incident 112",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T17:20:00Z",
+          "update_date": "2026-12-01T17:20:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T17:20:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.161578,
+          39.081681
+        ]
+      }
+    },
+    {
+      "id": "74661feb-0116-4ebf-8102-da016838ab89",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "US-50"
+          ],
+          "direction": "southbound",
+          "name": "Special Event 113",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T17:25:00Z",
+          "update_date": "2026-12-01T17:25:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T17:25:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 113"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.35067755683743,
+              38.94628219550848
+            ],
+            [
+              -77.34067755683742,
+              38.94628219550848
+            ],
+            [
+              -77.34067755683742,
+              38.95628219550848
+            ],
+            [
+              -77.35067755683743,
+              38.95628219550848
+            ],
+            [
+              -77.35067755683743,
+              38.94628219550848
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "9442b87f-3d7b-4ace-9e75-b0263ab3ba66",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "VA-267"
+          ],
+          "direction": "eastbound",
+          "name": "Weather Event 114",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T17:30:00Z",
+          "update_date": "2026-12-01T17:30:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T17:30:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.55722459637045,
+            38.867310992471474
+          ],
+          [
+            -77.52722459637044,
+            38.88731099247148
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a7c76af0-ae20-46d0-acbf-e1a684e5ec5a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "southbound",
+          "name": "Detour 115",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T17:35:00Z",
+          "update_date": "2026-12-01T17:35:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T17:35:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.39859130739768,
+              38.810095598734364
+            ],
+            [
+              -77.37859130739768,
+              38.82009559873436
+            ]
+          ],
+          [
+            [
+              -77.37859130739768,
+              38.82009559873436
+            ],
+            [
+              -77.35859130739767,
+              38.840095598734365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "d20f0b84-2dae-4d6d-9b96-655d1172f439",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Incident",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "eastbound",
+          "name": "Incident 116",
+          "description": "Multi-vehicle crash",
+          "creation_date": "2026-12-01T17:40:00Z",
+          "update_date": "2026-12-01T17:40:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Point",
+        "start_date": "2026-12-01T17:40:00Z",
+        "end_date": "2026-12-01T23:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "incident_type": "crash",
+        "vehicle_lane_impact": "some-lanes-closed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.981438,
+          39.192098
+        ]
+      }
+    },
+    {
+      "id": "6497073a-ba56-44f0-a10c-4d53717b824a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Planned Special Event",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "eastbound",
+          "name": "Special Event 117",
+          "description": "Large public event",
+          "creation_date": "2026-12-01T17:45:00Z",
+          "update_date": "2026-12-01T17:45:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "Polygon",
+        "start_date": "2026-12-01T17:45:00Z",
+        "end_date": "2026-12-02T04:00:00Z",
+        "planned_special_event_type": "Parade",
+        "planned_special_event_name": "Community Event 117"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.2124467847158,
+              38.94087469826087
+            ],
+            [
+              -77.20244678471579,
+              38.94087469826087
+            ],
+            [
+              -77.20244678471579,
+              38.95087469826087
+            ],
+            [
+              -77.2124467847158,
+              38.95087469826087
+            ],
+            [
+              -77.2124467847158,
+              38.94087469826087
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ea388c27-88ec-4602-ae40-6403d0f9f7c8",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Road Weather",
+          "road_names": [
+            "I-495"
+          ],
+          "direction": "westbound",
+          "name": "Weather Event 118",
+          "description": "Winter weather impact",
+          "creation_date": "2026-12-01T17:50:00Z",
+          "update_date": "2026-12-01T17:50:00Z"
+        },
+        "reference_post_unit": "miles",
+        "location_method": "LineString",
+        "start_date": "2026-12-01T17:50:00Z",
+        "end_date": "2026-12-02T00:00:00Z",
+        "is_start_position_verified": true,
+        "is_end_position_verified": true,
+        "road_weather_type": "Snow"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.50874573379491,
+            39.23318027311085
+          ],
+          [
+            -77.47874573379491,
+            39.25318027311085
+          ]
+        ]
+      }
+    },
+    {
+      "id": "c7f75daa-621c-41f9-bda5-23554184dd7a",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "a709e789-b932-47ef-a30a-9a532e0142e3",
+          "event_type": "Detour",
+          "road_names": [
+            "I-95"
+          ],
+          "direction": "northbound",
+          "name": "Detour 119",
+          "description": "Temporary detour route",
+          "creation_date": "2026-12-01T17:55:00Z",
+          "update_date": "2026-12-01T17:55:00Z"
+        },
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-01T17:55:00Z",
+        "end_date": "2026-12-01T23:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": true,
+        "incident_type": "road closure"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -77.519906781203,
+              38.969063039693445
+            ],
+            [
+              -77.49990678120301,
+              38.97906303969344
+            ]
+          ],
+          [
+            [
+              -77.49990678120301,
+              38.97906303969344
+            ],
+            [
+              -77.479906781203,
+              38.999063039693446
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

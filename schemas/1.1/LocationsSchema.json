@@ -1,0 +1,165 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Event Location Schemas",
+  "definitions": {
+    "Direction": {
+      "title": "Direction Enumerated Type",
+      "type": "string",
+      "enum": [
+        "northbound",
+        "eastbound",
+        "southbound",
+        "westbound",
+        "inner-loop",
+        "outer-loop",
+        "undefined",
+        "unknown"
+      ],
+      "description": "The direction of a road based on standard naming for US roads; indicates the direction the traffic flow not the real heading angle."
+    },
+    "BoundingBox": {
+      "title": "GeoJSON Bounding Box",
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "number"
+      },
+      "description": "Create a bounding box around an event using a minimum of four longitude and latitude coordinates. Information on the coordinate range for a Geometry, Feature, or FeatureCollection."
+    },
+    "Position": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "number"
+      }
+    },
+    "Point": {
+      "title": "GeoJSON Point",
+      "type": "object",
+      "required": [
+        "type",
+        "coordinates"
+      ],
+      "properties": {
+        "type": {
+          "const": "Point"
+        },
+        "coordinates": {
+          "$ref": "#/definitions/Position"
+        }
+      }
+    },
+    "LineString": {
+      "title": "GeoJSON LineString",
+      "type": "object",
+      "required": [
+        "type",
+        "coordinates"
+      ],
+      "properties": {
+        "type": {
+          "const": "LineString"
+        },
+        "coordinates": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/definitions/Position"
+          }
+        }
+      }
+    },
+    "Polygon": {
+      "title": "GeoJSON Polygon",
+      "type": "object",
+      "required": [
+        "type",
+        "coordinates"
+      ],
+      "properties": {
+        "type": {
+          "const": "Polygon"
+        },
+        "coordinates": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 4,
+            "items": {
+              "$ref": "#/definitions/Position"
+            }
+          }
+        }
+      }
+    },
+    "MultiLineString": {
+      "title": "GeoJSON MultiLineString",
+      "type": "object",
+      "required": [
+        "type",
+        "coordinates"
+      ],
+      "properties": {
+        "type": {
+          "const": "MultiLineString"
+        },
+        "coordinates": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "$ref": "#/definitions/Position"
+            }
+          }
+        }
+      }
+    },
+    "PointGeometry": {
+      "type": "object",
+      "required": [
+        "type",
+        "coordinates"
+      ],
+      "properties": {
+        "type": {
+          "const": "Point"
+        },
+        "coordinates": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": [
+            {
+              "$ref": "#/definitions/longitude"
+            },
+            {
+              "$ref": "#/definitions/latitude"
+            },
+            {
+              "$ref": "#/definitions/elevation"
+            }
+          ],
+          "additionalItems": false,
+          "description": "GeoJSON coordinate order: [longitude, latitude, elevation]"
+        }
+      },
+      "additionalProperties": false
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+    },
+    "latitude": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90
+    },
+    "elevation": {
+      "type": "number",
+      "description": "Elevation in feet (optional)."
+    }
+  },
+  "description": "Reusable direction, bounding-box, and GeoJSON geometry definitions."
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Camera (Image and Video) Schemas",
+  "definitions": {
+    "Camera": {
+      "Image": {
+        "type": "object",
+        "required": [
+          "image_url",
+          "image_timestamp",
+          "is_image_url_public",
+          "geometry"
+        ],
+        "properties": {
+          "image_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "A URL pointing to an image file for the camera image."
+          },
+          "is_image_url_public": {
+            "type": "boolean",
+            "description": "Identifies whether image_url is publicly accessible."
+          },
+          "image_timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The UTC date and time when the image was captured."
+          },
+          "image_update_frequency": {
+            "type": "integer",
+            "minimum": -1,
+            "description": "The frequency at which the image feed is updated, in seconds."
+          },
+          "geometry": {
+            "$ref": "LocationsSchema.json#/definitions/Point"
+          }
+        },
+        "description": "A camera, capable of capturing still images, that is either mobile (carried by a person or mounted on a moving vehicle) or stationary (deployed in the field)."
+      },
+      "Video": {
+        "type": "object",
+        "required": [
+          "video_url",
+          "video_timestamp",
+          "is_video_url_public",
+          "geometry"
+        ],
+        "properties": {
+          "video_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "A URL pointing to a video file for the camera."
+          },
+          "is_video_url_public": {
+            "type": "boolean",
+            "description": "Identifies whether video_url is publicly accessible."
+          },
+          "video_update_frequency": {
+            "type": "integer",
+            "minimum": -1,
+            "description": "The frequency at which the video feed is updated, in seconds."
+          },
+          "video_timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The UTC date and time when the video was captured."
+          },
+          "geometry": {
+            "oneOf": [
+              {
+                "$ref": "LocationsSchema.json#/definitions/Point"
+              },
+              {
+                "$ref": "LocationsSchema.json#/definitions/LineString"
+              },
+              {
+                "$ref": "LocationsSchema.json#/definitions/Polygon"
+              },
+              {
+                "$ref": "LocationsSchema.json#/definitions/MultiLineString"
+              }
+            ]
+          }
+        },
+        "description": "A camera, capable of capturing video, that is either mobile (carried by a person or mounted on a moving vehicle) or stationary (deployed in the field)."
+      }
+    }
+  },
+  "description": "Reusable direction, bounding-box, and GeoJSON geometry definitions."
+}

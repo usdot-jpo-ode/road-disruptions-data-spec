@@ -24,7 +24,7 @@
         "description": "An array of GeoJSON Feature objects which represent events."
       },
       "bbox": {
-        "$ref": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/LocationSchemas.json#/definitions/BoundingBox"
+        "$ref": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/LocationSchema.json#/definitions/BoundingBox"
       }
     },
     "description": "The GeoJSON output of an Event Feed v1.0 for Incidents, Planned Special Events, Road Weather, and Detours."

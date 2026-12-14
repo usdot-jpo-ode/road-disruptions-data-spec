@@ -1,5 +1,5 @@
 {
-    "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/FeedInfo.json",
+    "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/develop/schemas/1.0/FeedInfo.json",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "Event Feed Information",
     "type": "object",

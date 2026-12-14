@@ -1,5 +1,5 @@
 {
-    "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/EventFeed.json",
+    "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/develop/schemas/1.0/EventFeed.json",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "Events v1.0 Event Feed",
     "type": "object",
@@ -10,7 +10,7 @@
     ],
     "properties": {
       "feed_info": {
-        "$ref": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/FeedInfo.json"
+        "$ref": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/develop/schemas/1.0/FeedInfo.json"
       },
       "type": {
         "const": "FeatureCollection",
@@ -19,7 +19,7 @@
       "features": {
         "type": "array",
         "items": {
-          "$ref": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/EventFeature.json"
+          "$ref": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/develop/schemas/1.0/EventFeature.json"
         },
         "description": "An array of GeoJSON Feature objects which represent events."
       },

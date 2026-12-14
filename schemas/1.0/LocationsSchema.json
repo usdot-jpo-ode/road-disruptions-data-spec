@@ -1,5 +1,5 @@
 {
-    "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/LocationSchemas.json",
+    "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/develop/schemas/1.0/LocationSchema.json",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "Event Location Schemas",
     "definitions": {

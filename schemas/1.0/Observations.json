@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/Observations.json",
+  "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/develop/schemas/1.0/Observations.json",
   "title": "Transportation ITS Observations GeoJSON Feed (draft-07)",
   "description": "GeoJSON FeatureCollection for Road Weather, Automatic Vehicle Location (AVL), and Vehicle Canbus observations with feed metadata and authoritative data sources.",
   "type": "object",

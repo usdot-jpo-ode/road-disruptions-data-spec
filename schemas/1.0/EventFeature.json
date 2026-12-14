@@ -1,5 +1,5 @@
 {
-    "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/blob/develop/schemas/1.0/EventFeature.json",
+    "$id": "https://raw.githubusercontent.com/usdot-jpo-ode/road-disruptions-data-spec/develop/schemas/1.0/EventFeature.json",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "Event Feature (GeoJSON Feature)",
     "type": "object",
